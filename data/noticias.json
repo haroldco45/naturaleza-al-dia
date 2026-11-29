@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T09:15:58.488Z",
- "actualizadoBogota": "29 de noviembre de 2026 a las 4:15 a. m.",
+ "actualizado": "2026-11-29T18:08:20.729Z",
+ "actualizadoBogota": "29 de noviembre de 2026 a las 1:08 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 29,
+  "prensa": 27,
   "prensaBing": 12,
-  "prensaAmbiente": 10,
+  "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 5,
   "paginasConFoto": 0,
@@ -19,7 +19,7 @@
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 39
+  "segundos": 52
  },
  "wwf": [
   {
@@ -555,7 +555,7 @@
    "id": "prensa-pn6q2u",
    "titulo": "El debate por el futuro de Caquetá y Putumayo que han generado las bases del PND",
    "resumen": "",
-   "fecha": "2026-11-20T21:56:26.000Z",
+   "fecha": "2026-11-20T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE9kUG9ZdTRjRXhXcHB3SnJobWZrdURVaUZXOVNoLWpYRU9rLVNCa3BDekdCY3RmajFxSWFWWXpuZlYtZ2ZrdnN5Z3JOa2N2TW01WGNhM2ZhOEg1djd3NnlpV1ZsZTkydXppdU9YVXlyY1Y4T2lzM2ZrTks5S3VxYjFzOEtmX21aZXh6d21BclpVX1FSQlBDRG5uOEgteHlST2NpT25rdEw4MWFCMlM1WllibGFIbm5GMkE?oc=5",
@@ -1042,20 +1042,6 @@
    "titulo_en": "#WeLoveBogotá: Share what you love most about the capital and support it in the ‘We Love Cities’ initiative"
   },
   {
-   "id": "prensa-1ucicmp",
-   "titulo": "Cámara escondida captó un oso de anteojos en Manta, Cundinamarca",
-   "resumen": "",
-   "fecha": "2026-10-31T21:21:23.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnZ3RWIxdTZ4UVdSOEZTbFM3N3JuNWR2c2lzVG5xYWU5cnJsQk5mbXBSUy1BM25UTkszd193SEExaGNXWHNOazY1NF9ycEZLTXY0cnM4OVVSNlAtTXRXalV1R0ZwMFR2eHc5aHBxQVRxQ1d4cGlVcDd5VmQyaDhNNmlDS3BENXM0VktYekIydi1jS1BNNy05UA?oc=5",
-   "fuente": "Canal Capital",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-24T22:41:49.697Z",
-   "titulo_en": "Hidden camera captured a spectacled bear in Manta, Cundinamarca"
-  },
-  {
    "id": "prensa-1l2pp26",
    "titulo": "La enorme deuda con los océanos al cierre de la COP17 de biodiversidad",
    "resumen": "",
@@ -1068,6 +1054,20 @@
    "destacada": false,
    "primeraVez": "2026-11-01T13:00:21.002Z",
    "titulo_en": "The huge debt to the oceans at the close of biodiversity COP17"
+  },
+  {
+   "id": "prensa-1ucicmp",
+   "titulo": "Cámara escondida captó un oso de anteojos en Manta, Cundinamarca",
+   "resumen": "",
+   "fecha": "2026-10-31T07:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnZ3RWIxdTZ4UVdSOEZTbFM3N3JuNWR2c2lzVG5xYWU5cnJsQk5mbXBSUy1BM25UTkszd193SEExaGNXWHNOazY1NF9ycEZLTXY0cnM4OVVSNlAtTXRXalV1R0ZwMFR2eHc5aHBxQVRxQ1d4cGlVcDd5VmQyaDhNNmlDS3BENXM0VktYekIydi1jS1BNNy05UA?oc=5",
+   "fuente": "Canal Capital",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-24T22:41:49.697Z",
+   "titulo_en": "Hidden camera captured a spectacled bear in Manta, Cundinamarca"
   },
   {
    "id": "prensa-185b3im",
