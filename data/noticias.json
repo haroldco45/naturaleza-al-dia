@@ -1,26 +1,25 @@
 {
- "actualizado": "2026-11-27T02:05:42.207Z",
- "actualizadoBogota": "26 de noviembre de 2026 a las 9:05 p. m.",
+ "actualizado": "2026-11-29T01:07:29.815Z",
+ "actualizadoBogota": "28 de noviembre de 2026 a las 8:07 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 30,
+  "prensa": 29,
   "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 10,
   "notasAbiertas": 0,
   "fotosPrensa": 4,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 0,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 47
+  "segundos": 53
  },
  "wwf": [
   {
@@ -546,7 +545,7 @@
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkpHQ1lndV85MEtqYkU0SDZUS1FIQ3JNV2JLYnAxVlRFeHBYV0FVZWpCN3V4TURnWkl2eXhWQmpTQ3gxckVydG5oOEVTX0djOGlzZkptSWZqWkQxU0NibFVPSVpIY0xGNlZvN3VTN3Z1aGswb1dBZUNIdHA1eHJwZFJncUlfYU1rSW1xRUlPamtXemVMa3hOZWppd1F6Ums4VTB3Z2JTS2Fsb2J5c3FuMko5cEFwQ1JF?oc=5",
-   "fuente": "Vorágine - Periodismo Contracorriente",
+   "fuente": "Voragine",
    "tipo": "prensa",
    "destacada": false,
    "primeraVez": "2026-11-24T22:41:49.697Z",
@@ -567,20 +566,6 @@
    "titulo_en": "The debate on the future of Caquetá and Putumayo that has laid the foundations for the National Development Plan (PND)"
   },
   {
-   "id": "prensa-16170jd",
-   "titulo": "WWF exige un refuerzo de medios para frenar el deterioro del acuífero de Doñana",
-   "resumen": "",
-   "fecha": "2026-11-19T15:17:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSUJFYkJzMmJ0TWQ2UDlVS0dWNHpERXRqNWtIUFRMSjBsTjNFbkwtZGNGaVdGRDF5VnJ6T3ItaTc0XzhaOHZYM1pqWlYzVkhKRVpMMTZaQ2t1M1NtYXg4SUl3cl9Mbms3R3hzUklrQ1B5MFpwOG9nVUV3eUVDaGZ0Tmh6Sl9vU0RmREtERjZiVnJkUU9ia3VDUGlIVVEzQTlGZTNMRzBBdDFacDRfaFB5ZElOdDJKWkUtcE5QNzllNHhNanVTVGNtRHQ5SdIB5gFBVV95cUxNNlhUUUNoeVgyTDcxdkxsNURXMW5VV0NhTXNVMFRZZTJWSUdWcmZnTmZFZ1ZkNkpQNVdHaGM1dGFwRDJDV1VKWHg5eFBKR1dYRllVaWg2OU8tYUdNLU1vN3BmTXVjUVNWVmVlMXY1YWV1ZGU5aTUzbzZTc3VpOUlnZnNNRTNWbllpb1kxY21mZlMxX3Z2RlF0emx6V283VXU4TUd5SGliZWVQLXFGRDZfQWRzR0h5N1JIOHM3NHI0dTJ6YVMtNWNmamFtVW1LaUE4bEliaTI2X1BFUXRVZFpHMENqdFRsQQ?oc=5",
-   "fuente": "Infobae",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-25T15:57:06.209Z",
-   "titulo_en": "WWF calls for more resources to halt the deterioration of the Doñana aquifer"
-  },
-  {
    "id": "prensa-zv92my",
    "titulo": "Asegurar agua y energía, los desafíos de Colombia más allá de El Niño",
    "resumen": "",
@@ -595,18 +580,18 @@
    "titulo_en": "Securing water and energy: Colombia's challenges beyond El Niño"
   },
   {
-   "id": "prensa-souker",
-   "titulo": "Producir sin tumbar monte: el Pacto Caquetá se luce en Perú",
+   "id": "prensa-16170jd",
+   "titulo": "WWF exige un refuerzo de medios para frenar el deterioro del acuífero de Doñana",
    "resumen": "",
-   "fecha": "2026-11-17T08:09:08.000Z",
+   "fecha": "2026-11-19T08:00:00.000Z",
    "imagen": "",
    "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzZxZGt6MWhiNmNnenRHSUJibTF3XzdibHd2bHVQMUJtSHRLUHZXOV82Q2NXbzVRWVowM2hldURueUhGTElKb0o5blI5dHkxeGFDVXBhbENFT3A4OGFxXzA4VVNUMXBfdmhTc053Mi1JR0EzSEZYVjRMVUJwQ2g2QkJ1bVRPWDFnNUJKck5sSFoyQXpIUFlFdllLYUhkS0Vza0FrbUtlaTluYzBqaU9PRDln?oc=5",
-   "fuente": "CONtexto Ganadero",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSUJFYkJzMmJ0TWQ2UDlVS0dWNHpERXRqNWtIUFRMSjBsTjNFbkwtZGNGaVdGRDF5VnJ6T3ItaTc0XzhaOHZYM1pqWlYzVkhKRVpMMTZaQ2t1M1NtYXg4SUl3cl9Mbms3R3hzUklrQ1B5MFpwOG9nVUV3eUVDaGZ0Tmh6Sl9vU0RmREtERjZiVnJkUU9ia3VDUGlIVVEzQTlGZTNMRzBBdDFacDRfaFB5ZElOdDJKWkUtcE5QNzllNHhNanVTVGNtRHQ5SdIB5gFBVV95cUxNNlhUUUNoeVgyTDcxdkxsNURXMW5VV0NhTXNVMFRZZTJWSUdWcmZnTmZFZ1ZkNkpQNVdHaGM1dGFwRDJDV1VKWHg5eFBKR1dYRllVaWg2OU8tYUdNLU1vN3BmTXVjUVNWVmVlMXY1YWV1ZGU5aTUzbzZTc3VpOUlnZnNNRTNWbllpb1kxY21mZlMxX3Z2RlF0emx6V283VXU4TUd5SGliZWVQLXFGRDZfQWRzR0h5N1JIOHM3NHI0dTJ6YVMtNWNmamFtVW1LaUE4bEliaTI2X1BFUXRVZFpHMENqdFRsQQ?oc=5",
+   "fuente": "Infobae",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-11-18T19:19:03.472Z",
-   "titulo_en": "Producing without clearing forests: The Caquetá Pact shines in Peru"
+   "primeraVez": "2026-11-25T15:57:06.209Z",
+   "titulo_en": "WWF calls for more resources to halt the deterioration of the Doñana aquifer"
   },
   {
    "id": "prensa-1qlttl5",
@@ -719,6 +704,20 @@
    "destacada": false,
    "primeraVez": "2026-11-18T19:19:03.472Z",
    "titulo_en": "WWF warns of the possible failure of the Doñana environmental plan due to lack of implementation"
+  },
+  {
+   "id": "prensa-souker",
+   "titulo": "Producir sin tumbar monte: el Pacto Caquetá se luce en Perú",
+   "resumen": "",
+   "fecha": "2026-11-13T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzZxZGt6MWhiNmNnenRHSUJibTF3XzdibHd2bHVQMUJtSHRLUHZXOV82Q2NXbzVRWVowM2hldURueUhGTElKb0o5blI5dHkxeGFDVXBhbENFT3A4OGFxXzA4VVNUMXBfdmhTc053Mi1JR0EzSEZYVjRMVUJwQ2g2QkJ1bVRPWDFnNUJKck5sSFoyQXpIUFlFdllLYUhkS0Vza0FrbUtlaTluYzBqaU9PRDln?oc=5",
+   "fuente": "CONtexto ganadero",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-18T19:19:03.472Z",
+   "titulo_en": "Producing without clearing forests: The Caquetá Pact shines in Peru"
   },
   {
    "id": "prensa-1hj0z70",
