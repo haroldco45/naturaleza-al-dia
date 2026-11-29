@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-29T01:07:29.815Z",
- "actualizadoBogota": "28 de noviembre de 2026 a las 8:07 p. m.",
+ "actualizado": "2026-11-29T09:15:58.488Z",
+ "actualizadoBogota": "29 de noviembre de 2026 a las 4:15 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -9,7 +9,7 @@
   "prensaBing": 12,
   "prensaAmbiente": 10,
   "notasAbiertas": 0,
-  "fotosPrensa": 4,
+  "fotosPrensa": 5,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
@@ -19,7 +19,7 @@
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 53
+  "segundos": 39
  },
  "wwf": [
   {
@@ -1571,6 +1571,20 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "Wildlife fell 73% between 1970 and 2022: WWF points to causes and recovery pathways"
+  },
+  {
+   "id": "prensa-zl678f",
+   "titulo": "Itaú Colombia y WWF Colombia lanzan la segunda fase de “Páramos para el Futuro” para proteger las fábricas de agua del país",
+   "resumen": "",
+   "fecha": "2026-04-24T08:00:00.000Z",
+   "imagen": "https://i.revistapym.com.co/cms/2026/04/24143745/3-10.png?w=1280",
+   "credito": "© revistapym.com.co",
+   "enlace": "https://www.revistapym.com.co/articulos/marcas-sostenibles/97131/itau-colombia-y-wwf-colombia-lanzan-la-segunda-fase-de-paramos-para-el-futuro-para-proteger-las-fabricas-de-agua-del-pais",
+   "fuente": "revistapym.com.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-29T09:15:58.488Z",
+   "fotoRevisada": true
   }
  ],
  "videos": [
