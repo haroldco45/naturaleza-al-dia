@@ -1,25 +1,26 @@
 {
- "actualizado": "2026-11-29T18:08:20.729Z",
- "actualizadoBogota": "29 de noviembre de 2026 a las 1:08 p. m.",
+ "actualizado": "2026-11-30T23:14:21.442Z",
+ "actualizadoBogota": "30 de noviembre de 2026 a las 6:14 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 27,
+  "prensa": 26,
   "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 7,
   "notasAbiertas": 0,
-  "fotosPrensa": 5,
+  "fotosPrensa": 4,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 2,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 52
+  "segundos": 41
  },
  "wwf": [
   {
@@ -482,6 +483,34 @@
  ],
  "prensa": [
   {
+   "id": "prensa-wfab3j",
+   "titulo": "El negocio de invertir en la naturaleza: la oportunidad que tiene Colombia por delante",
+   "resumen": "",
+   "fecha": "2026-11-30T19:00:13.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJCRjZOQ2NNRW56NTU1R2lNY2gxY1Q1VzV0TWJnRnBabXZUeW9vWjFuMF9YNTNqdzJna0pBQkp2YzRsUjFfRmNKS3l4OE9hV2tqaHRwYzU4YVRwdGFMQUItcVloM1R0WWpwYnJqdFBqeTFtR2k4V2d2Y0g3bmljblV1QW8wV1VabWZEWW5Mckw5WWU0a0dIRjhEVWQ2ZVFKQ1NiTGxPQ2ZVeUVLM2p5cFNRVWM3LTREYzRtUTZpMjRtSWUxNFZJ?oc=5",
+   "fuente": "Forbes Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-30T23:14:21.442Z",
+   "titulo_en": "The business of investing in nature: the opportunity that lies ahead for Colombia"
+  },
+  {
+   "id": "prensa-12kvz70",
+   "titulo": "Grupo EPM reunirá a expertos para analizar el futuro sostenible de los territorios",
+   "resumen": "",
+   "fecha": "2026-11-27T23:00:29.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXdLSmR0LXBBZlRVLWVEQnNoY1hlbWdXT1h3VmdqSC1nOWp3TTB5OWdVNkl2bkNWUjl3ZEFjV0FKd0RZdGxja1BlMF9QS2h1aUxBV1Jyd1BPbllUNDJIRWE4R0o5TlQ4ZndndHl1YW0xZUZRTVBKQlBvS09TUlBJWmdpMVRWdzZ5WjBQWUxzbHhDdWJyNkFZQkxnYWJ1ZEFNcm12UEhnelhIRm5seEhROFpTcUE2ZGZqcWktSmZYS3lQRW9HTEE?oc=5",
+   "fuente": "La Prensa Oriente",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-30T23:14:21.442Z",
+   "titulo_en": "The EPM Group will bring together experts to discuss the sustainable future of regions"
+  },
+  {
    "id": "prensa-sh0v1d",
    "titulo": "¿Por qué la protección de los manglares es clave para la biodiversidad?",
    "resumen": "",
@@ -569,7 +598,7 @@
    "id": "prensa-zv92my",
    "titulo": "Asegurar agua y energía, los desafíos de Colombia más allá de El Niño",
    "resumen": "",
-   "fecha": "2026-11-19T14:00:00.000Z",
+   "fecha": "2026-11-19T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGZqNnRacFhuTERwQzNVU2tyMW8xakRIcDZFeWxBRWVLRmxEWm1fVkp0YVFfemtJSHlCeEc5WGtrdzVpRU5uMk8tQ3Q2blF2Q3NqTHFUbE1pSDRUV1ViNjRWSjdQNzBWMXlraFFmVXZTSTgwMlJvOXFWaksxVzBiY0oyQ2dobzFSUGhFQjZiVmFFSnZDY3pJ0gGrAUFVX3lxTE9zTlVQMEg3UUdJMklvRU9QbmlmTGJhQ3EtSFdCbzhWYzEyX2k0RkVwaUpqeTFYV2lBeGZKaFRHaTk2YmVJcnlmQjBCd20tUHIzR0FqOG12aUFld3dUT1otZUltWkN1em5HeGh4M216WktXaldIVXU3alZPTllWLTVPZ3BRUnFSQ04zZWFET0Z0ZzhvVVF0Y2pYRkFVLU9ZVzAyYnE2cjl2VU1wWQ?oc=5",
@@ -1557,34 +1586,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "Amazon Marathon 2026 joins the conservation of Guaviare with the planting of 2,800 trees"
-  },
-  {
-   "id": "prensa-bhebhz",
-   "titulo": "La fauna silvestre cayó 73% entre 1970 y el 2022: WWF señala causas y vías de recuperación",
-   "resumen": "",
-   "fecha": "2026-10-08T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWVgxdUhlY2ZXRTRMRHlBOExNc1EtNzlQRW5Pdkg2T1pkMS1WeW9oMjBnU0JZbHJpZmczMVJ4dTk1T1d2Q01qc1M1ZjV1N2R3dlk1Z0daSFZWQXRqaTZmX3dPQnd0bWRxQjJiLVBUdC04a0gtRVpRaEJiQ1VqSWRXdC1adnVySmQ3RTlfZk9Kb3luVGptSWF6RzlINlVtb05PVUlXTUpQVVZjM1l6ZVZyMjlCRkw?oc=5",
-   "fuente": "La Patria",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Wildlife fell 73% between 1970 and 2022: WWF points to causes and recovery pathways"
-  },
-  {
-   "id": "prensa-zl678f",
-   "titulo": "Itaú Colombia y WWF Colombia lanzan la segunda fase de “Páramos para el Futuro” para proteger las fábricas de agua del país",
-   "resumen": "",
-   "fecha": "2026-04-24T08:00:00.000Z",
-   "imagen": "https://i.revistapym.com.co/cms/2026/04/24143745/3-10.png?w=1280",
-   "credito": "© revistapym.com.co",
-   "enlace": "https://www.revistapym.com.co/articulos/marcas-sostenibles/97131/itau-colombia-y-wwf-colombia-lanzan-la-segunda-fase-de-paramos-para-el-futuro-para-proteger-las-fabricas-de-agua-del-pais",
-   "fuente": "revistapym.com.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-29T09:15:58.488Z",
-   "fotoRevisada": true
   }
  ],
  "videos": [
