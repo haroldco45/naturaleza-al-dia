@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-01T12:03:50.975Z",
- "actualizadoBogota": "1 de diciembre de 2026 a las 7:03 a. m.",
+ "actualizado": "2026-12-03T13:44:31.022Z",
+ "actualizadoBogota": "3 de diciembre de 2026 a las 8:44 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 9,
+  "prensa": 25,
   "prensaBing": 12,
-  "prensaAmbiente": 12,
+  "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 4,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
+  "traducciones": 3,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 54
+  "segundos": 57
  },
  "wwf": [
   {
@@ -483,6 +483,48 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1wymnsy",
+   "titulo": "Ministerio de Ambiente busca cortar 68 % el plástico mal gestionado a 2040 frente a la tendencia: comercios siguen con la Ley 2232",
+   "resumen": "",
+   "fecha": "2026-12-02T23:53:41.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HVmhjamFUX0lXVGl2LVUybm4xaWp0OG05a3BzYVhkN3VocG5RcjlaSEw0cEl6N1JMT3Nickd3WmJGQVhoRXBQdWxRY1psdWd0TkUwR3NRMGZMc2ZwNTg5cjRkOTA?oc=5",
+   "fuente": "Mas Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-03T13:44:31.022Z",
+   "titulo_en": "The Ministry of the Environment is seeking to cut poorly managed plastic by 68% by 2040, bucking the trend: businesses continue to comply with Law 2232"
+  },
+  {
+   "id": "prensa-uk1m64",
+   "titulo": "Patria Milagro busca reducir en 68% los residuos plásticos mal gestionados a 2040 -",
+   "resumen": "",
+   "fecha": "2026-12-02T23:34:06.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRZMGliM3JxSHV4Yl9lZExtWHJPa2FtZlN6NVJuRjd5Q2d4UVM0OGpQejhCX3N1TjVQQ3lrd1RYWlFIeFkwOXJ3a1pWdFBVR0Q3Zy1Md1lTbjNqOS11N1VmSGN5RFJPX3FVc2RSUUJBNC0wNW9EeHpsSXU5YmdMaGFXbUE0a1dhQXhrbFFIaF9IY21oS0xtampaQUlyTU01UjNyQ05kMXdRUGR0NnloS3RB?oc=5",
+   "fuente": "Ministerio de Ambiente y Desarrollo Sostenible",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-03T13:44:31.022Z",
+   "titulo_en": "Patria Milagro aims to reduce poorly managed plastic waste by 68% by 2040 -"
+  },
+  {
+   "id": "prensa-qrd9zk",
+   "titulo": "Expertos advierten sobre el electrodoméstico que más trabaja durante diciembre: podría aumentar el consumo de energía",
+   "resumen": "",
+   "fecha": "2026-12-02T21:55:05.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSTA2QU9iQjZkVi0yTmh2UzlkNy1XZlVQLUQ5a2hodFU5R2NFQ2RuNm9EYzdkNUtpY1JFRUJfR0Q0ekxkRXBaUmJjRkZQMTllRDlXd0dWemFwTTM4Q19PdDE5Y09YdEhsYmNvdFZDYVpkQzRHd2twZzlfMlJKdFB4eENfZE9LeEFqU2w2Y0plQnlmeVQxZlQxSF9heXVFcHRZbWNDZ3U3ZEc0VkI3X0F1aDYySVpBbVdIU2w1d3VTOU5LSDRZYVBCN1M1RnNSQVpTRnZnSi01QWdyNHBvdktkUThZTmNILTZKODJCUnpzS1NMQUNONjVYVFR0VQ?oc=5",
+   "fuente": "Revista Semana",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-03T13:44:31.022Z",
+   "titulo_en": "Experts warn about the appliance that works the hardest in December: it could increase energy consumption"
+  },
+  {
    "id": "prensa-wfab3j",
    "titulo": "El negocio de invertir en la naturaleza: la oportunidad que tiene Colombia por delante",
    "resumen": "",
@@ -570,11 +612,11 @@
    "id": "prensa-sz47pc",
    "titulo": "El aguacate que conecta empresarios, políticos, bancos y paraísos fiscales",
    "resumen": "",
-   "fecha": "2026-11-22T10:31:51.000Z",
+   "fecha": "2026-11-22T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkpHQ1lndV85MEtqYkU0SDZUS1FIQ3JNV2JLYnAxVlRFeHBYV0FVZWpCN3V4TURnWkl2eXhWQmpTQ3gxckVydG5oOEVTX0djOGlzZkptSWZqWkQxU0NibFVPSVpIY0xGNlZvN3VTN3Z1aGswb1dBZUNIdHA1eHJwZFJncUlfYU1rSW1xRUlPamtXemVMa3hOZWppd1F6Ums4VTB3Z2JTS2Fsb2J5c3FuMko5cEFwQ1JF?oc=5",
-   "fuente": "Voragine",
+   "fuente": "Vorágine - Periodismo Contracorriente",
    "tipo": "prensa",
    "destacada": false,
    "primeraVez": "2026-11-24T22:41:49.697Z",
@@ -763,20 +805,6 @@
    "titulo_en": "Neuquén shared its experience at an international hydrocarbons summit in Colombia"
   },
   {
-   "id": "prensa-ilrm70",
-   "titulo": "El Niño enciende las alertas por el agua y la energía en Colombia",
-   "resumen": "",
-   "fecha": "2026-11-11T21:13:08.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2d3cHNQZTUwRFItamMzbFJ0MFFhRi1jdXVpTVN6TFNPZF9UejN1czZEVU5jLUFYbjVJeE0yOF9rZzEtTVVsb0gwVDlKNDJVTF9mS2pYYXJFbHBTZTVnTVZGU3ZKc3dVUWlmX0tuOXJBX3RoMzNCNEIxaktEV1ZXNHl6SEZuSGE3WnVnLWtQTlpRei1CNDNwN0o4czU?oc=5",
-   "fuente": "Opanoticias",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-15T20:56:18.049Z",
-   "titulo_en": "El Niño triggers water and energy alerts in Colombia"
-  },
-  {
    "id": "prensa-1y9d4vi",
    "titulo": "Colombia tiene el 5 % del agua dulce renovable del mundo",
    "resumen": "",
@@ -789,6 +817,20 @@
    "destacada": false,
    "primeraVez": "2026-11-11T22:37:32.211Z",
    "titulo_en": "Colombia has 5% of the world's renewable freshwater"
+  },
+  {
+   "id": "prensa-ilrm70",
+   "titulo": "El Niño enciende las alertas por el agua y la energía en Colombia",
+   "resumen": "",
+   "fecha": "2026-11-11T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2d3cHNQZTUwRFItamMzbFJ0MFFhRi1jdXVpTVN6TFNPZF9UejN1czZEVU5jLUFYbjVJeE0yOF9rZzEtTVVsb0gwVDlKNDJVTF9mS2pYYXJFbHBTZTVnTVZGU3ZKc3dVUWlmX0tuOXJBX3RoMzNCNEIxaktEV1ZXNHl6SEZuSGE3WnVnLWtQTlpRei1CNDNwN0o4czU?oc=5",
+   "fuente": "Opanoticias",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-11-15T20:56:18.049Z",
+   "titulo_en": "El Niño triggers water and energy alerts in Colombia"
   },
   {
    "id": "prensa-155bxii",
@@ -1544,48 +1586,6 @@
    "destacada": false,
    "primeraVez": "2026-11-04T03:08:16.317Z",
    "titulo_en": "WWF calls on the EU not to protect the nature it defends on a global scale in Europe"
-  },
-  {
-   "id": "prensa-1qdyzh1",
-   "titulo": "La WWF advierte por la pérdida de biodiversidad y su vinculo con la producción de alimentos, energía y la economía",
-   "resumen": "",
-   "fecha": "2026-10-11T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzhyMGRLbHZ0N1o2TW41VEVNaUI1RlBqUnhRcWZfa0RhN1ZqQUFiUE84eTFta0oxbHdOcVY1cGUtcnFMVF9kdnM4ZFliMHc5aVZqejRpQ0lvcmh2M0VFQWJqYU41SERfUFdUeG9lX2ZaTEoxU0V2NGpnRmZQbXZBbjZqN0lpNVlUUGlWR2FILWZ1cmZRekdRSkdDV2hlMWNoaF9UMDMyRTVJczNsQ2N6SFFIT3VCMDhFZ3BUeE8zQXQ2LU9TYkUxa21jeVZEYXN0ZmVaWlM4UXd4d21fcGFlRV9ycWtCRWF4R0Q3eVpRRl9jeDTSAfgBQVVfeXFMTnY3bGhTdlltUC1ZZkxqbUVEckQxNFVHNEV5QWNSaUtqNUFibUxPSkhIdU5MM2hNS1lBV1owOWZJamNJQlIzRkV0bURkeV9nZ2UyME9HbHQ0d0R5Z05IVkFYcnhBb215TXM4c3drdGdBWjh1Z0NkQUY2c1k4alVXYWlQZnJnSndhYU1FSlVQUmVQNFZQME1LYWI3cHdzdDZhQi02Z3hlV01tT054V0JoOWwtelpwa2pRLXBOZVBjdXp5OGd5SW5jNHh5MGdFamtJOTY0U1c0dEZqaGxWY1dzMzdrUk9KYWhOWkJsaHhpT3M5a0tCUjN5aEE?oc=5",
-   "fuente": "Noticias Ambientales",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-02T19:41:43.681Z",
-   "titulo_en": "The WWF warns about the loss of biodiversity and its link with food production, energy and the economy"
-  },
-  {
-   "id": "prensa-1gcvsp7",
-   "titulo": "Biodiversidad en América Latina: las poblaciones de vida silvestre disminuyeron un 95 % | Señal Colombia",
-   "resumen": "",
-   "fecha": "2026-10-10T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFpPNFdXV056aGh2eW1UYV9wRjVfOVJja1pza01aaUwzc3RHWlRuNE1iMFBFUWlEdUNtN2xDWjdnTmRQeGhvRGtjeVdPMnJrbzRCeC1VVFVYZEdHeExsMEdHWVctTmJ1aWFsV082N3FMWkhUSzdXUXlVNDFNVV9PY1lVUFo4T3ZobVZ1NFJDU083SGZOalJVRXpwaUU2dTk3OUMwdjk2S0p1eWVqenFYa3Q1cWdCUdIBugFBVV95cUxOc01faU51RWNITWxNTlRlN2I5ZE55OWR2WUp4anNqQ0h3T25tNERGVUt5RXZ4S0NKanpIcDIydFNzaGJZUjZWR05ZSXpMSExzMjZiTnUwUDNlbzhBc0RVSGNzWnRqUXYwTkRlWlpFZGhyb0p4LXhBZzhZaHNITFdCZm8tVXFtTUdOTGE1WmNYUEQ0NGx5TnJnZjV5TXUtQWpsdnU5WHV0bnhzbzRlX3JxQUd2Ym5KemxtMWc?oc=5",
-   "fuente": "Señal Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Biodiversity in Latin America: Wildlife populations decreased by 95% | Signal Colombia"
-  },
-  {
-   "id": "prensa-yqvoi1",
-   "titulo": "WWF: biodiversidad de fauna silvestre cae 73% en 50 años",
-   "resumen": "",
-   "fecha": "2026-10-09T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pM29nT19wUHZQaEpFUllHSXQxV29Qb3FFbkhQM2gzdGtwZ016eF81b0RkdDFVODRaQzh6amh1V09lWmZNbzJwd0xFTkhnNGFYcmtBYy1YaE5ycG5oeWhIWFMxaW5lTjdXWGt3cEpCSQ?oc=5",
-   "fuente": "Fábrica de Periodismo",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-07T15:51:56.519Z",
-   "titulo_en": "WWF: wildlife biodiversity drops 73% in 50 years"
   }
  ],
  "videos": [
