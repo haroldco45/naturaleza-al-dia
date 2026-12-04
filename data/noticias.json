@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-03T13:44:31.022Z",
- "actualizadoBogota": "3 de diciembre de 2026 a las 8:44 a. m.",
+ "actualizado": "2026-12-04T08:29:39.031Z",
+ "actualizadoBogota": "4 de diciembre de 2026 a las 3:29 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 25,
+  "prensa": 23,
   "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 13,
   "notasAbiertas": 0,
-  "fotosPrensa": 4,
+  "fotosPrensa": 5,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
@@ -482,6 +482,48 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1mpw24b",
+   "titulo": "El plan con el que Colombia busca reducir los residuos plásticos en los próximos 14 años: el país busca disminuir en un 68 % residuos mal gestionados",
+   "resumen": "",
+   "fecha": "2026-12-03T22:47:06.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.dSCP7J1KHjoJZAoYE7p8Yw&pid=News",
+   "credito": "© El Tiempo on MSN",
+   "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcEhXQ2tjN2pXSXBzZzNKTmJ0STdxNV8zRDQ2YXBjQnE2ZTBFX0xOQmRlRGRFdVZYQjF1LWFtR0stT0NNNmxFV1BqSmtMdGJBbmJFTFhRdHBSWjktMmU5dHNqRC1HMkVaOG5qNTFQZndpNkIwYlNzOTA3UlRzdEs0Y21rdkhhaE82QXNxRmpsZzBOQVJlY2x6UDF1b3licWY3VnBHNGZ3RGVSbWRta29qT2dwbWFrLVY2Y1FCbDZWOHhXbm03TWJIM0ZvRmt3TGtnamg0UVRDa0lOYzRNZ2ZpQXlkSHpkUGdaaXZlMkEzczlGRVY2elNoUXB5eGxIUDhOck52aVU2VDRXUHlKTEI0X1ZtOVNwWUNwNVpaRGdCYWgzQkpYcXfSAasCQVVfeXFMUExxeXNac2lZaGVDSUVqOVh2d2huektfcXBvV0NudllFWWctRjk1RVk5YWRWOWd2TS1ONXRqQmxBWTZPbmYxWHczaTAzUDI1MFo2b0R6T05hY2k4NE5rOW8yV3FiV21iNGFjNHMwNFVDNEtZZWZiWk96TmhNRzRGQnVrdjVjV09wU1QtWkduM0FNMVJ4ZWpoYThXNmlaeVlaRlV0NWRsUXJKdlExUHFjVzktSzdyT3VkMWVDd2c1MDV0OWxQbVBSYkM4WTNHai1ZdFkxamFpYU4tQlNpeW9iT21ha3o2QzMwQzdNX3JfMFh4X0N6Z2lfNGF0Z2k1WHBic0FPbWNJZ1V1Z0hYWXo4b1ZxdUwwRkZOVUhrWExZRjVMOTJIVTRBUFYwOEk?oc=5",
+   "fuente": "El Tiempo",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-04T08:29:39.031Z",
+   "titulo_en": "Colombia's plan to reduce plastic waste over the next 14 years: The country aims to reduce poorly managed waste by 68%"
+  },
+  {
+   "id": "prensa-1jxpkw4",
+   "titulo": "Colombia busca reducir en 68 % los residuos plásticos y elevar el reciclaje al 59 % para 2040",
+   "resumen": "",
+   "fecha": "2026-12-03T19:33:45.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW4xNTdDWkRfZEVYNUNrbm1MTm54bHBFcE16LVFMNjJTRmZ4LWJuTmUtQ21CMU1ZSXZkM1dBUXdIbnY5UnZFYWJhTFBJQ1ZSdFcwaXg4NkZrTk1qb1FYb3VFdkZnSGJ5TFNaQmp3TDRpOFZoVXpsQkJwbXBWU3BNTWY3T3BjYlI3VFFNQ2VpNlczZm5ROEwxWGx0SdIBmwFBVV95cUxPOExJM01vZlo5WTlhZnVhTHcyaXRjLUlMVWc3YnhGMjJEY3lrWHE4V3BtejR3aWZaZFB0S0h1WWszVVp6blBSamd0VWRXVzZoaTNaZXZmSEtkT3dqYWstSHJrTDBBVGdDcHNmcXk5Y05JYkthY3V3dE1nWklfU0V3TUUzNm95dWdZSFZ0cFBjbHVJQ0RxVWpWYWdwYw?oc=5",
+   "fuente": "La FM",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-04T08:29:39.031Z",
+   "titulo_en": "Colombia aims to reduce plastic waste by 68% and increase recycling to 59% by 2040"
+  },
+  {
+   "id": "prensa-kacg5q",
+   "titulo": "Colombia plantea reducir 68% residuos plásticos mal gestionados para 2040 con enfoque en economía circular",
+   "resumen": "",
+   "fecha": "2026-12-03T15:23:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ080OVA1c0RuaURWN1pWUjQ0UUNMcGIwZUlDOU12T29Eak1va0FuQXBEWk1CWlQ5S2hsY0dPMDl1RzlHakVmcWlFcGwzWnNqbUZmWEt4Zjc4OG9GVDU2UkE3clE4andpOFl2UEJCNVJydklSdWZSQW8wcDJVODd2SGFJR25kUmRoYlQxakg2N0lnODBMY093anlPVkVZV3MzYVdaLXJ6TGpyOFUzU2xxZy1CaHJNalNLWGxPMmp0TXhtRWk3a2FPREE4Y1ZyRWs?oc=5",
+   "fuente": "BusinessCol.com",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-04T08:29:39.031Z",
+   "titulo_en": "Colombia plans to reduce poorly managed plastic waste by 68% by 2040, with a focus on the circular economy"
+  },
   {
    "id": "prensa-1wymnsy",
    "titulo": "Ministerio de Ambiente busca cortar 68 % el plástico mal gestionado a 2040 frente a la tendencia: comercios siguen con la Ley 2232",
@@ -1544,48 +1586,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T02:10:58.673Z",
    "titulo_en": "Between alertness and hope: What the 2026 Living Planet Report leaves us"
-  },
-  {
-   "id": "prensa-ei3lrx",
-   "titulo": "Lo que vivimos en Climate Week Medellín: ciudades que ya están cambiando la historia",
-   "resumen": "",
-   "fecha": "2026-10-14T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVYySmR4V2hUZzNkaUF6X3FZeXVSS2JlMlMzc2E4NUpFaThweHdjOERDYjVJQkJ1aGQ2TTJQREREN0lPZkczWEZrcGc0Smg2ZzZqeElWTDNRM2RMUEhhTG1CUFd1VW94ZE4ya1VLLTVFSHBueEpybDJ1WGN3cmdsUzlxZlM5bWwyOFFQVzBzbS11SUJZWXZXWUJzd1Nfc2RkOURZWkEySmo3d0NVMy1DcS16TC1HdG92QW1lQVpOWV9NQQ?oc=5",
-   "fuente": "Panda.org",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "What we experienced at Climate Week Medellín: cities that are already changing history"
-  },
-  {
-   "id": "prensa-10cm42g",
-   "titulo": "La pérdida de biodiversidad amenaza a la economía mundial: la mitad del PIB depende de la naturaleza, según WWF",
-   "resumen": "",
-   "fecha": "2026-10-14T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQVJQWVVsQS02WXlmbkRuMUlJTzZacm5Zd1IzSGF2aFVIaU1UOEpiZEdxYnAwbEx1X1BpTVlhQWNfOFZPSUtBN3ZXVG9IMy1qZEpGU0RLS19BQVNpSGQwQ2hBcjFnUUlfS1BfbXA3cTF5QzB1OHdzUmhZZWI0aWZjalk3emZScWpGNDJkOFQ2b3doUkJ5SE52UERPZDJTclJ1anNGN045cmRtMXFDd3ExNHAtNlQ1Tmt0NlhLZHMteXFLSkQxN1RMV0N4U1BQTUdBMktQdzZKYUdEdFV0ZXhoTi1renFHRzJpNHc?oc=5",
-   "fuente": "Forbes Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Biodiversity loss threatens the global economy: half of GDP depends on nature, according to WWF"
-  },
-  {
-   "id": "prensa-1t38bh9",
-   "titulo": "WWF pide a la UE no desproteger en Europa la naturaleza que defiende a escala mundial",
-   "resumen": "",
-   "fecha": "2026-10-14T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcl95LUptLWM1TmVXQnoyWlhKSjFrR0tQWldUWU5WUTBOZnRQQWhFODNtZm9wZnJZWDRMaS01c1c1NWNXSWV1dGZpMG45Z0d5R1JiZGtNaFFOWHlqSUFZWldzREN5WHdadlJxNFZmMTRHU0hmcWx5My1pZEJIMzlfYjY5TzIydThTR0ZQNkFnaVJWS0NqaDVKV2lLWVgtRXROai1SaG9OcWFFTF9OZXdhTm1GMGphU1NheE9ub2dwT2hmZTVtMHVBWHk1SE5xcDVpNndKc9IB7wFBVV95cUxOS2dRUlk2UWRnU0l1QjNBMUtzSVBNekRCdzFlcXBuLWRmRjFJNDFBZ1duUzJyU0x3NEJ5MHBybFE2aWh5MEdfTjgxM0lnbFJQVkw1YlBkX2hvc2R2aUdiX1RqMkxqRE0zWlU1NHNZT0lfRHp5OWJnZU4ySnlzbTctX0ZvSVF2NUpZT2J0b0p6Z1hMWHpPbnd1MVplZW40RExmQ0ZDb0ZNWXJvV0JsbzdUZmxsTHdEcEVDWXM5V0VrN1VzTWRSQkRkYUdFZFZSbEZ6NUhCd3RUOW5iR3FVNXUxMmk3X3U5WU16OXBTeGFwbw?oc=5",
-   "fuente": "Infobae",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-04T03:08:16.317Z",
-   "titulo_en": "WWF calls on the EU not to protect the nature it defends on a global scale in Europe"
   }
  ],
  "videos": [
