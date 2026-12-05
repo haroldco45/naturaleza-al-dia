@@ -1,28 +1,25 @@
 {
- "actualizado": "2026-12-05T00:04:27.387Z",
- "actualizadoBogota": "4 de diciembre de 2026 a las 7:04 p. m.",
+ "actualizado": "2026-12-05T08:17:22.010Z",
+ "actualizadoBogota": "5 de diciembre de 2026 a las 3:17 a. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 24,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 19,
   "prensaBing": 12,
   "prensaAmbiente": 15,
-  "notasAbiertas": 3,
+  "notasAbiertas": 0,
   "fotosPrensa": 5,
-  "paginasConFoto": 4,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 16,
+  "traducciones": 2,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "api.allorigins.win",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 46
+  "segundos": 40
  },
  "wwf": [
   {
@@ -592,6 +589,34 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1qwuq1j",
+   "titulo": "Residuos plásticos: meta de circularidad al 2040",
+   "resumen": "",
+   "fecha": "2026-12-05T02:20:15.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMW1sVW5LOUIzanc4RkxBeHlRSnNnbzlGOGozMHNfZjBGMTdjT09ENGtvV09yWEQ0aXJTWExsUXozTW5SYy14dnJUUjNHSHIzN0NJcWViTVgwNHZqQ0RTMnFvelBnNGV3aXZ5QnhSSjRxU1FWakh5Rzk2ZWUtQlJpVU0xRG4wbGd6UkpRadIBlwFBVV95cUxOTGU2ZkVuMTRPb2t3TjlfelJJZzB1ckprNXVwLWYtcHVHRVJqYVBybVVIVmNmSGRyQ3VvN25wTjRPNnV3cUFlVnZPaTVfcU9WdVozWmFpcDl0ZzdPY2V4MmhrN3FPR2JoMlFMbnpRU2U2RG1FcFBKRGtvcHJBbFB5V3FVOW5QTFpmV3dOclpCQ0szanIxd1Nz?oc=5",
+   "fuente": "Diario Occidente",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T08:17:22.010Z",
+   "titulo_en": "Plastic waste: Circularity target by 2040"
+  },
+  {
+   "id": "prensa-bjjpda",
+   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
+   "resumen": "",
+   "fecha": "2026-12-05T00:06:17.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2Ewc3JIcG9idEFTTHc3N1RMMEFJRV9sQ1VSRzFxMnFnODJkaHZEb0N2VHpvaEFUWTk0aEJIVW5FdDZrRlpuTU84T3ZOTEdPbkxEeWJuUEVRdV9TazkwdWV3cUU5S09LTWlod25LeUJOdDdFTUJfTVg1aUJtNzFsT1V1eEtMZw?oc=5",
+   "fuente": "Diario del Sur",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T08:17:22.010Z",
+   "titulo_en": "WHAT IS IT LIKE TO TAKE PART IN A SCIENTIFIC EXPEDITION?"
+  },
   {
    "id": "prensa-bq5683",
    "titulo": "Estas son las 12 especies animales amenazadas en Colombia",
@@ -1654,20 +1679,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "WWF warns of loss of 95% of wildlife in Latin America: what is at risk?"
-  },
-  {
-   "id": "prensa-144zz0s",
-   "titulo": "Autoridades ambientales nacionales plantean reformar las compensaciones",
-   "resumen": "",
-   "fecha": "2026-10-15T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmFsT1Nna1lXUHBFMmxBb09yWUxmRmw2M1dVMWY2TG1NMFZoa3V0Z1ljYUQ5VE9WTExkcmp1cjJ1c19qQTBmVnFhZ292a0ZreWZWTHo3a09pZWFoQXVpSWpORmUxazJReEgtbHYxV1RqdzNEdFhzNXVSQmpCM2J5WlQ4Szh6d25HOEZ0dHBaWWZRQ3FXZUR0bDRQYXR0NkxpRU05YWduYWN1SUkzUkNSLXlWUdIBswFBVV95cUxNUXp6aDR4bWEyZlBKUHp5R0c2S1M3enFIU19VdW95a05xeVJtV2hTWWFtOFFvd2NoR3U5S3lBcGZRRjI1U3NiUk9TSFhLOThvYXMySFhjNy1sZHZOMWNMT3k0NWxxdnIwNU9tbGlwcE1FcERPeGJTWlZ6ajk2RWdxczZjVHdFN2s0VUJsR2pFb25NTmhDUXEwS29GeFBaLU45MlRJRFFyYkRWeDdXUno1bnJUOA?oc=5",
-   "fuente": "LaRepublica.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-27T10:52:42.588Z",
-   "titulo_en": "National environmental authorities consider reforming compensation"
   }
  ],
  "videos": [
