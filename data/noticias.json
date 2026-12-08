@@ -1,25 +1,27 @@
 {
- "actualizado": "2026-12-06T04:13:34.758Z",
- "actualizadoBogota": "5 de diciembre de 2026 a las 11:13 p. m.",
+ "actualizado": "2026-12-08T03:43:28.314Z",
+ "actualizadoBogota": "7 de diciembre de 2026 a las 10:43 p. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 17,
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
+  "prensa": "error: HTTP 503",
   "prensaBing": 12,
-  "prensaAmbiente": 12,
+  "prensaAmbiente": "error: HTTP 503",
   "notasAbiertas": 0,
-  "fotosPrensa": 5,
-  "paginasConFoto": 0,
+  "fotosPrensa": 7,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 0,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "news.google.com": "directo",
+   "www.wwf.org.co": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 41
+  "segundos": 48
  },
  "wwf": [
   {
@@ -88,7 +90,7 @@
    "resumen": "La hoja de ruta de esta agenda busca reducir significativamente las toneladas anuales de consumo y ...",
    "fecha": "2026-12-04T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/original/plasticoscelebraciones.png",
-   "credito": "© WWF",
+   "credito": "© Julian Hahne / WWF Mesoamérica",
    "enlace": "https://www.wwf.org.co/?402571/Manejo-de-plasticos-en-Colombia-hacia-2040",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
@@ -104,7 +106,7 @@
    "resumen": "A partir de esta práctica con campesinos, pueblos indígenas y firmantes de paz se promueve la ...",
    "fecha": "2026-11-27T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/original/turismoguaviare.png",
-   "credito": "© WWF",
+   "credito": "© WWF Colombia",
    "enlace": "https://www.wwf.org.co/?402472/turismo-de-naturaleza-en-el-Guaviare",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
@@ -120,7 +122,7 @@
    "resumen": "En un momento decisivo para la acción climática global, en Antalya (Turquía) no hubo resultados ...",
    "fecha": "2026-11-23T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/original/cierrecop31.png",
-   "credito": "© WWF",
+   "credito": "© UN Climate Change - Kiara Worth",
    "enlace": "https://www.wwf.org.co/?402398/Conclusiones-cierre-de-la-COP31-en-Turquia-Antalya",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
@@ -589,6 +591,19 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1uavm87",
+   "titulo": "Trazan hoja de ruta 2040 de Acción de Plásticos en Colombia",
+   "resumen": "",
+   "fecha": "2026-12-06T16:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.OXJ1JmsmPTXIeHwh5pV3ZQ&pid=News",
+   "credito": "© El Nuevo Siglo",
+   "enlace": "https://www.elnuevosiglo.com.co/bienestar/trazan-hoja-de-ruta-2040-de-accion-de-plasticos-en-colombia",
+   "fuente": "El Nuevo Siglo",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-08T03:43:28.314Z"
+  },
   {
    "id": "prensa-1qwuq1j",
    "titulo": "Residuos plásticos: meta de circularidad al 2040",
@@ -1679,6 +1694,20 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "WWF warns of loss of 95% of wildlife in Latin America: what is at risk?"
+  },
+  {
+   "id": "prensa-zl678f",
+   "titulo": "Itaú Colombia y WWF Colombia lanzan la segunda fase de “Páramos para el Futuro” para proteger las fábricas de agua del país",
+   "resumen": "",
+   "fecha": "2026-04-24T08:00:00.000Z",
+   "imagen": "https://i.revistapym.com.co/cms/2026/04/24143745/3-10.png?w=1280",
+   "credito": "© revistapym.com.co",
+   "enlace": "https://www.revistapym.com.co/articulos/marcas-sostenibles/97131/itau-colombia-y-wwf-colombia-lanzan-la-segunda-fase-de-paramos-para-el-futuro-para-proteger-las-fabricas-de-agua-del-pais",
+   "fuente": "revistapym.com.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-08T03:43:28.314Z",
+   "fotoRevisada": true
   }
  ],
  "videos": [
@@ -2933,24 +2962,24 @@
       "alt": "imagen Protege a la nutria"
      },
      {
-      "img": "https://www.wwf.org.co/sites/default/files/2025-10/Medium_WW1119368.jpg",
-      "credito": "© WWF",
-      "alt": "imagen Protege a la Tortuga Marina"
-     },
-     {
       "img": "https://www.wwf.org.co/sites/default/files/2025-10/oso-anteojos_1.jpg",
       "credito": "© WWF",
       "alt": "imagen Protege al Oso de Anteojos"
      },
      {
-      "img": "https://www.wwf.org.co/sites/default/files/2025-12/Medium_WW239156_1.jpg",
-      "credito": "© WWF",
-      "alt": "imagen Protege al chigüiro"
-     },
-     {
       "img": "https://www.wwf.org.co/sites/default/files/2025-12/Medium_WW1124149_1.jpg",
       "credito": "© WWF",
       "alt": "imagen Protege a la ballena"
+     },
+     {
+      "img": "https://www.wwf.org.co/sites/default/files/2025-10/Medium_WW1119368.jpg",
+      "credito": "© WWF",
+      "alt": "imagen Protege a la Tortuga Marina"
+     },
+     {
+      "img": "https://www.wwf.org.co/sites/default/files/2025-10/delfin-rosado_1.jpg",
+      "credito": "© WWF",
+      "alt": "imagen Protege al Delfín Rosado"
      }
     ],
     "pagina": "https://www.wwf.org.co/_como_ayudar_/adopta_una_especie/"
@@ -3051,48 +3080,6 @@
     "credito": "© WWF Colombia",
     "alt": "",
     "pagina": "https://www.wwf.org.co/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/plasticoscelebraciones.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402571/Manejo-de-plasticos-en-Colombia-hacia-2040"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/turismoguaviare.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402472/turismo-de-naturaleza-en-el-Guaviare"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/turismocorredor.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402472/turismo-de-naturaleza-en-el-Guaviare"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/turismoguaviarecolombia.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402472/turismo-de-naturaleza-en-el-Guaviare"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/turismocomunitario.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402472/turismo-de-naturaleza-en-el-Guaviare"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/cierrecop31a.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402398/Conclusiones-cierre-de-la-COP31-en-Turquia-Antalya"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/original/cierrecop31.png",
-    "credito": "© WWF",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/?402398/Conclusiones-cierre-de-la-COP31-en-Turquia-Antalya"
    },
    {
     "img": "https://wwflac.awsassets.panda.org/img/fotografi-a-aerea-rio-igara-parana-en-la-chorrera--1---1-_796957.webp",
@@ -3501,8 +3488,50 @@
     "credito": "© Shutterstock",
     "alt": "gallery1",
     "pagina": "https://www.wwf.org.co/que_hacemos/plasticos/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/large_ww2122298_1_744422.jpg",
+    "credito": "© WWF / Vincent Kneefel",
+    "alt": "gallery1",
+    "pagina": "https://www.wwf.org.co/que_hacemos/plasticos/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/fork_dice_744467.png",
+    "credito": "© WWF",
+    "alt": "WWF",
+    "pagina": "https://www.wwf.org.co/que_hacemos/plasticos/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/we4theplanet_745191.jpg",
+    "credito": "© We4ThePlanet",
+    "alt": "slider",
+    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/_dsc4926_745193.jpg",
+    "credito": "© Diana Salazar / WWF-Colombia",
+    "alt": "slider",
+    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/whatsapp_image_2019_09_30_at_4_51_05_pm__1__745195.jpg",
+    "credito": "© WWF Colombia",
+    "alt": "slider",
+    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/colombianos_745194.jpg",
+    "credito": "© WWF Colombia",
+    "alt": "slider",
+    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/wwd_cabezote_landing_sabiduria_salvaje_745183.jpg",
+    "credito": "© Sabiduría Salvaje",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-05T00:04:27.387Z"
+  "actualizado": "2026-12-08T03:43:28.314Z"
  }
 }
