@@ -1,27 +1,24 @@
 {
- "actualizado": "2026-12-08T03:43:28.314Z",
- "actualizadoBogota": "7 de diciembre de 2026 a las 10:43 p. m.",
+ "actualizado": "2026-12-08T15:19:44.486Z",
+ "actualizadoBogota": "8 de diciembre de 2026 a las 10:19 a. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": "error: HTTP 503",
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 17,
   "prensaBing": 12,
-  "prensaAmbiente": "error: HTTP 503",
+  "prensaAmbiente": 11,
   "notasAbiertas": 0,
-  "fotosPrensa": 7,
-  "paginasConFoto": 28,
+  "fotosPrensa": 6,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 2,
   "rutas": {
-   "www.wwf.org.co": "directo",
+   "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 48
+  "segundos": 34
  },
  "wwf": [
   {
@@ -602,7 +599,8 @@
    "fuente": "El Nuevo Siglo",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-08T03:43:28.314Z"
+   "primeraVez": "2026-12-08T03:43:28.314Z",
+   "titulo_en": "They draw up a 2040 roadmap for Plastics Action in Colombia"
   },
   {
    "id": "prensa-1qwuq1j",
@@ -1011,18 +1009,18 @@
    "titulo_en": "Neuquén shared its experience at an international hydrocarbons summit in Colombia"
   },
   {
-   "id": "prensa-1y9d4vi",
+   "id": "prensa-27gocu",
    "titulo": "Colombia tiene el 5 % del agua dulce renovable del mundo",
    "resumen": "",
-   "fecha": "2026-11-11T12:10:00.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.Yz8rkyVdFd-cCzRl85cTzQ&pid=News",
-   "credito": "© Diario del Sur",
-   "enlace": "https://www.diariodelsur.com.co/noticias/colombia-tiene-el-5-del-agua-dulce-renovable-del-mundo",
-   "fuente": "Diario del Sur",
+   "fecha": "2026-11-11T20:11:47.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.Yia3ObTRTN3dgC4UyhE-rQ&pid=News",
+   "credito": "© Semana on MSN",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWdJS0p4RVh5OEVMTWI0VmZ0dTk0OVVwMURIR05pU1ZMVkxJS3JobjhsM3JOZkU0c0NuMk12ek9kR3VXdnJ3VFJLY2g3S0JYWUlMQlN2RmZoWVRVRmtaQ3o2aTZGSTl4SXI0S0N2WlNHSHF5X0I0ZWIxSXdlTGg4Ry1KdkQzX3RLUXJlZ2FqSDY?oc=5",
+   "fuente": "HSB Noticias",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-11-11T22:37:32.211Z",
-   "titulo_en": "Colombia has 5% of the world's renewable freshwater"
+   "primeraVez": "2026-12-08T15:19:44.486Z",
+   "titulo_en": "Colombia has 5% of the world's renewable fresh water"
   },
   {
    "id": "prensa-ilrm70",
@@ -1680,34 +1678,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "What's going on with the wildlife? WWF warns of critical decline in America"
-  },
-  {
-   "id": "prensa-1bb5bq0",
-   "titulo": "WWF alerta por pérdida del 95 % de fauna silvestre en América Latina: ¿qué está en riesgo?",
-   "resumen": "",
-   "fecha": "2026-10-15T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWRvZE9RUEJoM3VRTThiNVhQT09YSVhxc1lTMzBjTUxjWURVT2xLUDZQT1hPS0JzUGxyQUlRa1JxcENlNXRKanVDMmpGdFpnOURqd1Y1SlQzRmVpdWN4MjFMOVU0dWVlcGpmV3lPWGpqUC1uS0I5Nlo0TjIzRGg5aHdaa3pwQTNIYjNWY3BSYWdWZHhKRnhsQlRBWW1VTVZkNWtWYXQ5c2NpU1VMa2hWb0xLUlUwUDhQMkxWWtIB0AFBVV95cUxNTWpsN04tcTZPbHVhbVVQS05XZEF1VDhBaTE5eG5DODNsd1h2UW5xbUc4XzRneG1tVEJFSW1BamFkVlhxajROUlhmU1YzT2JXUnQ5TnpfX3hfc1FGNXJsMkZKSzZZZGp0dXZUOThBNl9scldlVm14YjdQUktDcGxOMF9aT1NxRVBicUpyTXZlWDFCa29uRTVlZlRibkNXZ0otVkVmUTRVTHQzcDN0R1VIRElSMjJxaUo0alExMmtxRm9fdUJPczhEZ1JRWkM5YUVj?oc=5",
-   "fuente": "Caracol Radio",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "WWF warns of loss of 95% of wildlife in Latin America: what is at risk?"
-  },
-  {
-   "id": "prensa-zl678f",
-   "titulo": "Itaú Colombia y WWF Colombia lanzan la segunda fase de “Páramos para el Futuro” para proteger las fábricas de agua del país",
-   "resumen": "",
-   "fecha": "2026-04-24T08:00:00.000Z",
-   "imagen": "https://i.revistapym.com.co/cms/2026/04/24143745/3-10.png?w=1280",
-   "credito": "© revistapym.com.co",
-   "enlace": "https://www.revistapym.com.co/articulos/marcas-sostenibles/97131/itau-colombia-y-wwf-colombia-lanzan-la-segunda-fase-de-paramos-para-el-futuro-para-proteger-las-fabricas-de-agua-del-pais",
-   "fuente": "revistapym.com.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-08T03:43:28.314Z",
-   "fotoRevisada": true
   }
  ],
  "videos": [
