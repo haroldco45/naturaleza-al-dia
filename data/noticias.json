@@ -1,27 +1,25 @@
 {
- "actualizado": "2026-12-10T04:31:10.990Z",
- "actualizadoBogota": "9 de diciembre de 2026 a las 11:31 p. m.",
+ "actualizado": "2026-12-10T20:42:06.436Z",
+ "actualizadoBogota": "10 de diciembre de 2026 a las 3:42 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 19,
-  "prensaBing": 11,
-  "prensaAmbiente": "error: HTTP 429",
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 21,
+  "prensaBing": 12,
+  "prensaAmbiente": 11,
   "notasAbiertas": 0,
-  "fotosPrensa": 6,
-  "paginasConFoto": 28,
+  "fotosPrensa": 7,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
+  "traducciones": 2,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 31
+  "segundos": 37
  },
  "wwf": [
   {
@@ -592,18 +590,46 @@
  ],
  "prensa": [
   {
+   "id": "prensa-i48hiu",
+   "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
+   "resumen": "",
+   "fecha": "2026-12-10T10:08:39.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3dkNmlRSjA3cExlVEs1ZnUxZFg4S3Zja3ZHeEFBem52QVdTTTRrYlhnVGNuQ2t4a2VtOFJEaFg0UklzVnBZaWYydk9ZMUFGSUlvY1o0TEVmNS1tMlhGdGdjY3lodDhOb2szX2tyOGdTcFZjdUtoaEtKRjBBNmtrbXhSMHBPOGdQZERNS1p4Vk82TTd2RjV6Sld5VkZUM3p3dk5aRndrc200UkRVaXJrenNUNi03MDlrTkJlRFMzWkRzZFpMZGlBOWVUM29rZw?oc=5",
+   "fuente": "Latam Mobility",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T20:42:06.436Z",
+   "titulo_en": "Colombia presents roadmap to reduce poorly managed waste and increase recycling from 13% to 59%"
+  },
+  {
    "id": "prensa-1p44nhf",
    "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
    "resumen": "",
    "fecha": "2026-12-10T02:57:41.000Z",
-   "imagen": "",
-   "credito": "",
+   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
+   "credito": "© La Octava",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
    "fuente": "La Octava",
    "tipo": "prensa",
    "destacada": false,
    "primeraVez": "2026-12-10T04:31:10.990Z",
    "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
+  },
+  {
+   "id": "prensa-ni379e",
+   "titulo": "Nueva ofensiva contra contaminación por plásticos",
+   "resumen": "",
+   "fecha": "2026-12-08T06:59:52.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZqLUZxbUt0NnVQUk55LVpzdk5FWGR3S0wzbHp0WTRHLVRPdUlhb2hSSEhhbVdSR0Racm5jUENLV0FqTDQ4Nkd4TVNudHRvdzU1bXlMQUVWeEMzeWMtb0NyQUFWVjVGYnVOZjR4SlI3MEhqM1FZSXdFbFBkeHNyb3VPVzBKanJ4WFNacGZmSm8tU2xBS0E?oc=5",
+   "fuente": "El Nuevo Siglo",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T20:42:06.436Z",
+   "titulo_en": "New offensive against plastic pollution"
   },
   {
    "id": "prensa-1uavm87",
@@ -1653,34 +1679,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T21:28:45.578Z",
    "titulo_en": "The visit of a young Andean bear in the Farallones of Cali was recorded on video"
-  },
-  {
-   "id": "prensa-lpveq7",
-   "titulo": "El preocupante panorama de la fauna silvestre en el mundo: ¿nos estamos quedando sin animales?",
-   "resumen": "",
-   "fecha": "2026-10-17T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVc5WUQ3dEFIcTJwXzNvUGZvSmNqNXdWWUdDVUhObE1POFFrb2xsMTZwb3AzdDFRN09qdzF3S0JodmFlbThUSTFkWXBFZVhVVmQtQXktNGc3eGNaOXc5dUlTLU9acFZVZ0FDZTM5eEszcXpZcG1heUdHeHEyX0Y1ZzlrMEp2ZEF1RURvRmhTa0F6VVRGMEpOaEV5LVNkcl9OZ0lnM2tlaUhTbDBMMFdtQnhyUl9WRWZTNDJKQlBJRXZmWXBUVldfTG9IV1E0ZDIxaFQ0enp3UGxld9IB3wFBVV95cUxPWjY0b0RDYU12Y000djEyT003a0dyaHhWclJYWTExb2hlNWRvYWNkbmFTXzZxbWdSbkowbDdEcUdxbURFWTVtdW1GNjc1ZG9KdHRXbVdoQVZYS0FWSWRoUG5mU0o2NWs3ZU9WQ20zbi0wcTlpZDZBWUYzVnNTQU5PUmg1VU9BeXJMTlh1WHZfWVJ4OVZlcDdTS1Q3ekRtQmVLUkZSSFZyY1EtWlNTcVpNaVNlTU5VUTBVMEp1SU9ka1EyYk5sbnA3ZE56SzBIWGEtelV3dm1PSVk4Tk5jWjVF?oc=5",
-   "fuente": "Revista Semana",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "The worrying landscape of wildlife in the world: are we running out of animals?"
-  },
-  {
-   "id": "prensa-uegiv1",
-   "titulo": "Más de 30 personas culminaron con éxito el curso “Finanzas para la naturaleza” apoyado por la CARDER",
-   "resumen": "",
-   "fecha": "2026-10-16T23:22:10.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZHB6TXRxWE5tRldRYy11UmY3SC1hN1dkT3VOVHV6N21FX0o1Q0lOSi1pdmZhSC1lRDVPVjNCS19VYUx3QXE1azZtY0VzLThWNlpRcFlBSUhoYkEyUFpLN084Nms5Tm50NFN4U2NRMTVSbTQ2YXVUeW5ob0t1SDdpV3ZnUEhNTmxUR1hYNFRjZlBwQkgzdjVDc1hCRUZSQll4UVFFaVV1emlSeUNTVWR3SnJhOHVWZEFVa0FTaHVXbTZLUQ?oc=5",
-   "fuente": "El Expreso",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "More than 30 people successfully completed the course \"Finance for nature\" supported by the carder"
   }
  ],
  "videos": [
