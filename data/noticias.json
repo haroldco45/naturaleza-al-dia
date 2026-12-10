@@ -1,25 +1,27 @@
 {
- "actualizado": "2026-12-09T13:29:59.612Z",
- "actualizadoBogota": "9 de diciembre de 2026 a las 8:29 a. m.",
+ "actualizado": "2026-12-10T04:31:10.990Z",
+ "actualizadoBogota": "9 de diciembre de 2026 a las 11:31 p. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 18,
-  "prensaBing": 12,
-  "prensaAmbiente": 10,
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
+  "prensa": 19,
+  "prensaBing": 11,
+  "prensaAmbiente": "error: HTTP 429",
   "notasAbiertas": 0,
   "fotosPrensa": 6,
-  "paginasConFoto": 0,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 1,
   "rutas": {
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 19
+  "segundos": 31
  },
  "wwf": [
   {
@@ -589,6 +591,20 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-1p44nhf",
+   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
+   "resumen": "",
+   "fecha": "2026-12-10T02:57:41.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
+   "fuente": "La Octava",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T04:31:10.990Z",
+   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
+  },
   {
    "id": "prensa-1uavm87",
    "titulo": "Trazan hoja de ruta 2040 de Acción de Plásticos en Colombia",
@@ -1665,20 +1681,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "More than 30 people successfully completed the course \"Finance for nature\" supported by the carder"
-  },
-  {
-   "id": "prensa-zk9of4",
-   "titulo": "¿Qué está pasando con la fauna silvestre? WWF advierte crítico declive en América",
-   "resumen": "",
-   "fecha": "2026-10-16T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekFJb3lTYlpUT3U4ZXcwdVdaaEZTNGlwa29fM05DOFN3Z2YzTk1fZ1p3V3RGaDVaTHlKNWdubTlaUU1PWlRGNTlnakI4VHJOZzVmNnJnRDFFbEN4UkRQbTNhTkctM2w0RU8yN3VZNkIwUVV1eGh4VVlCV3ZQdkNaMWhNMWxDQ3Nmay1fdVpwLVFHYTN1TjA3V2ZCbEN6d2F5dVRvN0FJT1BlMFQzNTh4aUpwRTBQMThna0ItVG1KeUMtaS1tdkE?oc=5",
-   "fuente": "Universidad Distrital Francisco José de Caldas",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "What's going on with the wildlife? WWF warns of critical decline in America"
   }
  ],
  "videos": [
@@ -3503,6 +3505,6 @@
     "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-08T03:43:28.314Z"
+  "actualizado": "2026-12-10T04:31:10.990Z"
  }
 }
