@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-10T20:42:06.436Z",
- "actualizadoBogota": "10 de diciembre de 2026 a las 3:42 p. m.",
+ "actualizado": "2026-12-11T10:50:16.560Z",
+ "actualizadoBogota": "11 de diciembre de 2026 a las 5:50 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 21,
   "prensaBing": 12,
-  "prensaAmbiente": 11,
+  "prensaAmbiente": 13,
   "notasAbiertas": 0,
-  "fotosPrensa": 7,
+  "fotosPrensa": 9,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 2,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 4,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 37
+  "segundos": 36
  },
  "wwf": [
   {
@@ -590,6 +590,62 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1x34v73",
+   "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
+   "resumen": "",
+   "fecha": "2026-12-11T10:11:02.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.gq3SCfgLasMsSF2VmhH7jw&pid=News",
+   "credito": "© Pulzo",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVNSQnFZZWRIaFRDc1AzOWdGeE04alNiN01BZzRnWl9uZlBxbGlFajVMNEFvUGFPalJ0ZTRDWmhTWjc0dmdMT1d4UDlmTHFHUnZubWZqUGRVRlEtakFvV2hnMHNfenhHTmpUS19UZEFKVUhrdm1rcTJvM05wSVEwLU5xdFJfOGZLRVN6R1k2bl9uMEY0N3ViaU4weFhFRnF6b0lxYXRLYlJNNldIOHREejZ6bkUzMUw5OGxJR1lqRkRIcDcxcjY1cDRRWTnSAdIBQVVfeXFMTi02S2xEVW9KRnRab09qcmVLYUJUb3hERWZrTWY0MWsxaDk3UllBdWt0SGFhWVRnXzVZRkVTcmU0TVhzZEFoRVY1Q1dJYXpIN2hlck9VMDd6anVUNS1YMXlpOTJoazV6cTNJd01nQ0d2WmM3U2JDNnlnb0taa0ZqcXl2ZlZub09BcnMtUHZEZFA4N2dQb285blY1RU9Ca253YmRkbHM0VGgtMDk1dkN2SmxkVWZqYkMzMXRsQ3pLV2dWai14elNLZ1ZiVFFZVGdMcnpR?oc=5",
+   "fuente": "Pulzo",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Bogotá presents the new Management Plan for the conservation of the Entrenubes Mountain Ecological District Park"
+  },
+  {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-11T10:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
+  },
+  {
+   "id": "prensa-15cfpiy",
+   "titulo": "¿Viaja por carretera este fin de año? Tenga en cuenta a los animales que cruzan las vías",
+   "resumen": "",
+   "fecha": "2026-12-11T00:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.EhWuVHgKCNVzqeLNSdNWwg&pid=News",
+   "credito": "© El Espectador on MSN",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWjZ2QjhPNXJqM1NBcnh2eVBQVVJKM0Z2Z3o2bkxaNElDeTZ0Z2lUQWtnZFA5bEh0eWhWRFNDTUROUENvOGo3OEJNU3BSSTd5N1hnZlZiRU1zcWlfMVhMUVBVM1R4Rzdhek1uMFlMTTNMSHhoZ2FxdmhuZzhjMXM0VnoycEMwNkx1SUVtU0JaazJlWTNQaUwtcnJaYzBxRktBQmEzbDMwVlk0eWZfcl8xekd5NU1uQ0VJZkloMF9ISldPc2hkYWVjckRfWFZSQnJ3NThnRlpES1Z6TjI0Y0HSAd4BQVVfeXFMTlo2dkI4TzVyajNTQXJ4dnlQUFVSSjNGdmd6Nm5MWjRJQ3k2dGdpVEFrZ2RQOWxIdHloVkRTQ01ETlBDbzhqNzhCTVNwUkk3eTdYZ2ZWYkVNc3FpXzFYTFFQVTNUeEc3YXpNbjBZTE0zTEh4aGdhcXZobmc4YzFzNFZ6MnBDMDZMdUlFbVNCWmsyZVkzUGlMLXJyWmMwcUZLQUJhM2wzMFZZNHlmX3JfMXpHeTVNbkNFSWZJaDBfSEpXT3NoZGFlY3JEX1hWUkJydzU4Z0ZaREtWek4yNGNB?oc=5",
+   "fuente": "El Espectador",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Are you traveling by road this New Year's Eve? Be aware of animals crossing the tracks"
+  },
+  {
+   "id": "prensa-19wtq4x",
+   "titulo": "Colombia presentó el programa por la conservación de los felinos silvestres",
+   "resumen": "",
+   "fecha": "2026-12-10T21:03:19.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdnJ5VlNmMUhTV1Q1UllfcnJYNU4wTVhJM0F2dDBHSUtNRWRVWU1TU1MzdWpWdVU3QWJtRDRIR3FEM3FFblk3bmxINDBmNWE0d0c0MDhmWlRMQWhfZ3BZSlZZQ1ZMTFNqbEpkeWFicUpSRnl4STk4cEdqWQ?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Colombia presented the program for the conservation of wild cats"
+  },
+  {
    "id": "prensa-i48hiu",
    "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
    "resumen": "",
@@ -775,7 +831,7 @@
    "id": "prensa-wfab3j",
    "titulo": "El negocio de invertir en la naturaleza: la oportunidad que tiene Colombia por delante",
    "resumen": "",
-   "fecha": "2026-12-01T00:04:52.000Z",
+   "fecha": "2026-11-30T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJCRjZOQ2NNRW56NTU1R2lNY2gxY1Q1VzV0TWJnRnBabXZUeW9vWjFuMF9YNTNqdzJna0pBQkp2YzRsUjFfRmNKS3l4OE9hV2tqaHRwYzU4YVRwdGFMQUItcVloM1R0WWpwYnJqdFBqeTFtR2k4V2d2Y0g3bmljblV1QW8wV1VabWZEWW5Mckw5WWU0a0dIRjhEVWQ2ZVFKQ1NiTGxPQ2ZVeUVLM2p5cFNRVWM3LTREYzRtUTZpMjRtSWUxNFZJ?oc=5",
@@ -1637,48 +1693,6 @@
    "destacada": false,
    "primeraVez": "2026-10-24T01:44:27.869Z",
    "titulo_en": "Living Landscapes: Communities, Memory and Conservation"
-  },
-  {
-   "id": "prensa-1b3iium",
-   "titulo": "‘COP17 de biodiversidad debe acelerar implementación y ofrecer resultados en lugar de promesas’",
-   "resumen": "",
-   "fecha": "2026-10-19T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Rk1WbThDSGg2WWdiZ1hjbnFqLWJKTXJqTWVxT0VxLV9VcDhHb0NTM2Z0ZlM2MXVCTTBNb1NoR0txWENiOGczQTA4S2d4Q0JIV29KS19pLUh6SHY2c3JiQlRPRDdiUHVfSHJoUnFZV2JLMm55ZDlF?oc=5",
-   "fuente": "WWF Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "‘Biodiversity COP17 must accelerate implementation and deliver results rather than promises’"
-  },
-  {
-   "id": "prensa-185graa",
-   "titulo": "Las poblaciones de fauna silvestre disminuyeron un 73 % en 52 años, según informe de WWF",
-   "resumen": "",
-   "fecha": "2026-10-18T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTjVGQlRwbEZGLXVQVEpCODBWUlZqU0xWV3BBeE9rM1VuYmtPaTc4WEVNVEQ0c2d3QnNUMVYwYVBSczRjRGlRRU5idUM0SkNSbWFlcjFHd3NyVlJ4R2hDeWZBeHBLWmpyVWNzMENWaEpDb3NXLWxoeVZ3WFJnT3lSYjBERUhHR3NITE5RRDNpTUFYa2o2SHRFb3hfZ0E0SmcyZ1c4RVdiZGw4bUdTZWp1NVlDVWFvTXVEZ080NTAzQlNSdWZ1UlhpWEJB0gHKAUFVX3lxTFBvVW51clFqVTNiT0tvelNMTmtkTnBqNk1iNUhfNTlnNXlyR0Z3TkcwcUxyM09scWNYNHczTVhwTVUzb29PZWtPZU8xV2ExX3BDWXJJbEE4TGhNaHU1MGtGQWZreDNOQmdibFBkVmlpR0d0dHhzSnJmZENpejVNb21ody1WbFp5aWJQdmgwb3lMeFp4MDlDTEtDbEN5LWhOYXZyT19td0dwRUwyQnVSekQ5SnRoRjdibWRDa053ZXA4blFINXdxcFktZXc?oc=5",
-   "fuente": "Noticias RCN",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Wildlife populations decreased by 73% in 52 years, according to WWF report"
-  },
-  {
-   "id": "prensa-7r9y2n",
-   "titulo": "En video quedó registrada la visita de un de oso andino joven en los Farallones de Cali",
-   "resumen": "",
-   "fecha": "2026-10-17T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTZablBYbi1ZdzFFeGlZalFiYnFQMDEwd0pURFFHVnRiSVlGZ3ZWQkRvejZTTXlSTGRrREoyMVZyeUxaQ2VvVGwtdUZQQWpnLXp2N3NMUXNDZzNrMEc4VFhyY1NIZk1vZlN2UEhCVkVhUFczcFNlZTdaQTI2QXpzMTdsUjI5YXhBR0EzSDhGb0hydmxKdDBkRkZyYVlhOXNuMGNOZHJ6WTNpWmotalp6bnduaHRCbEE5SkFLUnZ1MkdPTWJlRmlCQXJGQdIB3wFBVV95cUxQYzVnUlNuYUJqclROcnJpMEdaZGRZRWRkUTJBZXVya2EyZmdDSllSU0dLaDZDYW1YMmFfLTEzRGlyLUNkcXZfSG9rMThJZ0diR0lBcEE4ZVhZVmtXby1HVjBEWlFVX3FqejcyYU1NQ2pLcGxhaXBnRUIyMUs0ZnlSRUhraEIyazhXd0VLeUhoQ0VoRHFFRTdNbmtpUlA1alRPbUxOSFlHSU9BMWlRbkJQcU9hVEZieGJNcGdoMldvQlVCc2lIcnpxenFhTGpheU9XRUlDRExnZEdQMV91eGVn?oc=5",
-   "fuente": "El Espectador",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T21:28:45.578Z",
-   "titulo_en": "The visit of a young Andean bear in the Farallones of Cali was recorded on video"
   }
  ],
  "videos": [
