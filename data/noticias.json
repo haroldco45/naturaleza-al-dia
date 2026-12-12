@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11T10:50:16.560Z",
- "actualizadoBogota": "11 de diciembre de 2026 a las 5:50 a. m.",
+ "actualizado": "2026-12-12T04:02:04.975Z",
+ "actualizadoBogota": "11 de diciembre de 2026 a las 11:02 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -14,12 +14,13 @@
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 4,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 36
+  "segundos": 40
  },
  "wwf": [
   {
@@ -590,6 +591,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1wg7fd7",
+   "titulo": "Plan de Manejo de Entrenubes define la ruta para conservarlo",
+   "resumen": "",
+   "fecha": "2026-12-11T18:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnhfRkJZbzNSM1Y3MWRma29pWkd1dDB5LS1TU01ZQjUzLWRIdFNJRkNpS2ZoRlRNbEVOYmlqRURjb1loRVJfZUFjVDRnLUJKVHpnbWRnLXhxQk9vaFZ2WWcyYjVKQVpXZVlXSEhqY3gxNGN5RnIxNFZ1SFZRakxXeUp6MVU0YXg2N2NEYTBoSUFkZw?oc=5",
+   "fuente": "Kienyke",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-12T04:02:04.975Z",
+   "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
+  },
+  {
    "id": "prensa-1x34v73",
    "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
    "resumen": "",
@@ -744,6 +759,20 @@
    "titulo_en": "These are the 12 endangered animal species in Colombia"
   },
   {
+   "id": "prensa-1b0f9vv",
+   "titulo": "CODS Analiza Informe Planeta Vivo WWF 2026 - Analista invitado: Daniel Cadena",
+   "resumen": "",
+   "fecha": "2026-12-04T20:40:28.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGJjSzJDTnY2Y0JrUzlDaW52SDF4Mkc2S1NKTUE5THdtcERISlltYUN4LU9xaVRIWG5fdmE1SzRtSnA3R01zRHJ3bG9RV3dReGRDc2FjSWJXcHJyczIxUjltMHBMclFySlNvNUN6RjB1NHpGajdrMlJYM3NmSVE1QjJCaTdKU2l1ZHV3SFlxRHBLM2VsZmNJa2pPbkstOW45emh0clotTVQxZlJYbThlUS1XdHM3UHBkS21QTjBfTFNONXBSWklnMDM0Rjg?oc=5",
+   "fuente": "Universidad de los Andes",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-12T04:02:04.975Z",
+   "titulo_en": "CODS Analyzes WWF Living Planet Report 2026 - Guest Analyst: Daniel Cadena"
+  },
+  {
    "id": "prensa-1mpw24b",
    "titulo": "El plan con el que Colombia busca reducir los residuos plásticos en los próximos 14 años: el país busca disminuir en un 68 % residuos mal gestionados",
    "resumen": "",
@@ -817,7 +846,7 @@
    "id": "prensa-qrd9zk",
    "titulo": "Expertos advierten sobre el electrodoméstico que más trabaja durante diciembre: podría aumentar el consumo de energía",
    "resumen": "",
-   "fecha": "2026-12-02T21:55:05.000Z",
+   "fecha": "2026-12-02T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSTA2QU9iQjZkVi0yTmh2UzlkNy1XZlVQLUQ5a2hodFU5R2NFQ2RuNm9EYzdkNUtpY1JFRUJfR0Q0ekxkRXBaUmJjRkZQMTllRDlXd0dWemFwTTM4Q19PdDE5Y09YdEhsYmNvdFZDYVpkQzRHd2twZzlfMlJKdFB4eENfZE9LeEFqU2w2Y0plQnlmeVQxZlQxSF9heXVFcHRZbWNDZ3U3ZEc0VkI3X0F1aDYySVpBbVdIU2w1d3VTOU5LSDRZYVBCN1M1RnNSQVpTRnZnSi01QWdyNHBvdktkUThZTmNILTZKODJCUnpzS1NMQUNONjVYVFR0VQ?oc=5",
@@ -1665,37 +1694,18 @@
    "destacada": false,
    "primeraVez": "2026-10-26T07:38:51.850Z",
    "titulo_en": "Regenerative agriculture: a commitment to recovering soils and transforming rural development in Colombia"
-  },
-  {
-   "id": "prensa-11ejexk",
-   "titulo": "WWF España pide al Gobierno acelerar las medidas para frenar la pérdida de biodiversidad de cara a 2030",
-   "resumen": "",
-   "fecha": "2026-10-21T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcjUzeHNqLV9PbzNjS0VWdC1VU3VwTWFOR3IzMkZ0LTc5WDNTV3B3R3RpVG5EZ18yWHl6WGdzYTlGNGRsUnp5b1ktWU15LUFHeC1ZYmVMMlFSNkNxbGdYNGtOcXdFWTRDOWlFSGpyOFpXTFNYUlo3UHE5Y3BOV1llTDd6TjJVV2s2Q2h3N3l3M2xONUx3b1FFeHZ2c3RPd2VycGVHQjA5a2Fkd3hJXzZUNzJ0QzNSLTZOMnMxeU45NDJFM2hHckU4bXRRemNJSjZmZ3pHQWtrR3RwTUlFc25EMDRnMUNxRTJELTFzVNIBhwJBVV95cUxPblBxenJqTFFIb1hvdlBZQWxLVXk1M1FYMVF6MXJzS0VmNE9vdm9BXy1Hb0xqQlotTGd5RVNIV2hrY01wM0lLSHY0RmdHR3ZGTFpBMDYwQmg5YWRZQXZHV1BsbGw0UHhXazZLcGFuQWthSmVzWmhEV0NYYlN1Z3FzRUd3aF9QNUZ4UktSUGgyblFKb3dWd1ZBWWxzTWtlWElVdXNZcGpvaDNTNkN4cjByQk9nVlFMbUJ2MTg5QXNYVTlZYmJEcERRNFl3WHNxSkdfUWpGT3ZkUEFDUDRvQ2RUX3hFaEw0eklOcDg0TG5nWm9iaDRtSU1WZENYU2VoRGIwZVF4ZVRQZw?oc=5",
-   "fuente": "Infobae",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "WWF Spain calls on the Government to accelerate measures to halt the loss of biodiversity by 2030"
-  },
-  {
-   "id": "prensa-42cv5s",
-   "titulo": "Paisajes vivos: comunidades, memoria y conservación",
-   "resumen": "",
-   "fecha": "2026-10-20T05:34:11.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaElsa1VIRm9LcThOYUlSLXZqZUI1MjlpLUlfc3k4TmhtSFNsLUJMVXB1bm9kTWtXenRjYl9wc1l3VTRycTNNZjcycGhZUkR1ZE1acUlFdENBaDRnMTNpNHdZSEJuVllHQnhHUHlSR1dVWUlIYjByN2FiUnNjaDA5dENwak1YT0VNZ0tkcENMYTU1TV9ZamNGV1Q5WlV6QQ?oc=5",
-   "fuente": "La Red Cultural del Banco de la República",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-24T01:44:27.869Z",
-   "titulo_en": "Living Landscapes: Communities, Memory and Conservation"
   }
  ],
  "videos": [
+  {
+   "id": "w938AZe0FUY",
+   "titulo": "¿Por qué son tan importantes los felinos salvajes en Colombia? 🐆🐆🐆",
+   "resumen": "Celebramos la reciente firma del Programa Nacional para su conservación, que busca mantener paisajes conectados y reducir las amenazas: https://www.wwf.org.co/?402653/Programa-Nacional-de-Felinos-en-Colombia",
+   "fecha": "2026-12-11T16:56:08+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Why are wild cats so important in Colombia? 🐆🐆🐆",
+   "resumen_en": "We celebrate the recent signing of the National Program for its conservation, which seeks to maintain connected landscapes and reduce threats: https://www.wwf.org.co/?402653/Programa-Nacional-de-Felinos-en-Colombia"
+  },
   {
    "id": "VOPvOjlYrgc",
    "titulo": "¿Has probado el cacao antes de que se convierta en chocolate? 🍫🌱",
@@ -1956,15 +1966,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Ovid | Before and After Conservation | WWF Colombia",
    "resumen_en": "Ovidio Ledesma, who after years of dedicating himself to hunting and logging, ended up becoming a forest ranger in Planes de San Rafael for over 20 years. Today, he is the caretaker of a private reserve, from where he pr"
-  },
-  {
-   "id": "Q7zyvD7feSM",
-   "titulo": "Jairo's Story | Before and After Conservation | WWF Colombia",
-   "resumen": "Jairo Sedano Santamaría was destined to be a cattle rancher until the day when nature conservation arrived \"at his doorstep.\" This is the story of how he decided to transform over 40 hectares of grasslands into a natural",
-   "fecha": "2023-10-09T15:15:18+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "Jairo's Story | Before and After Conservation | WWF Colombia",
-   "resumen_en": "Jairo Sedano Santamaría was destined to be a cattle rancher until the day when nature conservation arrived \"at his doorstep.\" This is the story of how I decided to transform over 40 hectares of grasslands into a natural"
   }
  ],
  "media": {
