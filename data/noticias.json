@@ -1,27 +1,57 @@
 {
- "actualizado": "2026-12-12T19:59:13.805Z",
- "actualizadoBogota": "12 de diciembre de 2026 a las 2:59 p. m.",
+ "actualizado": "2026-12-13T08:29:31.502Z",
+ "actualizadoBogota": "13 de diciembre de 2026 a las 3:29 a. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 22,
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
+  "prensa": 21,
   "prensaBing": 12,
   "prensaAmbiente": 12,
-  "notasAbiertas": 0,
+  "notasAbiertas": 1,
   "fotosPrensa": 9,
-  "paginasConFoto": 0,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
+  "traducciones": 0,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 22
+  "segundos": 40
  },
  "wwf": [
+  {
+   "id": "wwf-7njzjp",
+   "titulo": "Colombia present&#243; el programa por la conservaci&#243;n de los felinos silvestres",
+   "resumen": "<a href=\"http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402653\" target=\"_blank\"><img src=\"//wwflac.awsassets.panda.org/img/jaguar_en_el_agua_774471.jpg\" width=\"10%\" height=\"auto\" border=\"0\" align=\"left\" hspace=\"4\" vspace=\"2\"/><h1>Colombia present&#243; el prog…",
+   "fecha": null,
+   "imagen": "",
+   "credito": "",
+   "enlace": "http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402653",
+   "fuente": "WWF Colombia",
+   "tipo": "wwf",
+   "destacada": false,
+   "primeraVez": "2026-12-13T08:29:31.502Z"
+  },
+  {
+   "id": "wwf-402653",
+   "titulo": "Colombia presentó el programa por la conservación de los felinos silvestres",
+   "resumen": "Para el 2050, se busca proteger las poblaciones de estos animales y los paisajes de los que ...",
+   "fecha": "2026-12-10T17:00:00.000Z",
+   "imagen": "https://wwflac.awsassets.panda.org/img/original/jaguar-felinos-colombia.png",
+   "credito": "© WWF",
+   "enlace": "https://www.wwf.org.co/?402653/Programa-Nacional-de-Felinos-en-Colombia",
+   "fuente": "WWF Colombia",
+   "tipo": "wwf",
+   "destacada": false,
+   "primeraVez": "2026-12-13T08:29:31.502Z",
+   "fotoRevisada": true
+  },
   {
    "id": "wwf-7njyuo",
    "titulo": "Agenda 2040 de Acci&#243;n de Pl&#225;sticos en Colombia: la oportunidad ambiental, social y econ&#243;mica",
@@ -646,20 +676,6 @@
    "titulo_en": "Are you traveling by road this New Year's Eve? Be aware of animals crossing the tracks"
   },
   {
-   "id": "prensa-19wtq4x",
-   "titulo": "Colombia presentó el programa por la conservación de los felinos silvestres",
-   "resumen": "",
-   "fecha": "2026-12-10T21:03:19.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdnJ5VlNmMUhTV1Q1UllfcnJYNU4wTVhJM0F2dDBHSUtNRWRVWU1TU1MzdWpWdVU3QWJtRDRIR3FEM3FFblk3bmxINDBmNWE0d0c0MDhmWlRMQWhfZ3BZSlZZQ1ZMTFNqbEpkeWFicUpSRnl4STk4cEdqWQ?oc=5",
-   "fuente": "WWF Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T10:50:16.560Z",
-   "titulo_en": "Colombia presented the program for the conservation of wild cats"
-  },
-  {
    "id": "prensa-i48hiu",
    "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
    "resumen": "",
@@ -786,20 +802,6 @@
    "titulo_en": "CODS Analyzes WWF Living Planet Report 2026 - Guest Analyst: Daniel Cadena"
   },
   {
-   "id": "prensa-1mpw24b",
-   "titulo": "El plan con el que Colombia busca reducir los residuos plásticos en los próximos 14 años: el país busca disminuir en un 68 % residuos mal gestionados",
-   "resumen": "",
-   "fecha": "2026-12-03T22:47:06.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.dSCP7J1KHjoJZAoYE7p8Yw&pid=News",
-   "credito": "© El Tiempo on MSN",
-   "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcEhXQ2tjN2pXSXBzZzNKTmJ0STdxNV8zRDQ2YXBjQnE2ZTBFX0xOQmRlRGRFdVZYQjF1LWFtR0stT0NNNmxFV1BqSmtMdGJBbmJFTFhRdHBSWjktMmU5dHNqRC1HMkVaOG5qNTFQZndpNkIwYlNzOTA3UlRzdEs0Y21rdkhhaE82QXNxRmpsZzBOQVJlY2x6UDF1b3licWY3VnBHNGZ3RGVSbWRta29qT2dwbWFrLVY2Y1FCbDZWOHhXbm03TWJIM0ZvRmt3TGtnamg0UVRDa0lOYzRNZ2ZpQXlkSHpkUGdaaXZlMkEzczlGRVY2elNoUXB5eGxIUDhOck52aVU2VDRXUHlKTEI0X1ZtOVNwWUNwNVpaRGdCYWgzQkpYcXfSAasCQVVfeXFMUExxeXNac2lZaGVDSUVqOVh2d2huektfcXBvV0NudllFWWctRjk1RVk5YWRWOWd2TS1ONXRqQmxBWTZPbmYxWHczaTAzUDI1MFo2b0R6T05hY2k4NE5rOW8yV3FiV21iNGFjNHMwNFVDNEtZZWZiWk96TmhNRzRGQnVrdjVjV09wU1QtWkduM0FNMVJ4ZWpoYThXNmlaeVlaRlV0NWRsUXJKdlExUHFjVzktSzdyT3VkMWVDd2c1MDV0OWxQbVBSYkM4WTNHai1ZdFkxamFpYU4tQlNpeW9iT21ha3o2QzMwQzdNX3JfMFh4X0N6Z2lfNGF0Z2k1WHBic0FPbWNJZ1V1Z0hYWXo4b1ZxdUwwRkZOVUhrWExZRjVMOTJIVTRBUFYwOEk?oc=5",
-   "fuente": "El Tiempo",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-04T08:29:39.031Z",
-   "titulo_en": "Colombia's plan to reduce plastic waste over the next 14 years: The country aims to reduce poorly managed waste by 68%"
-  },
-  {
    "id": "prensa-1jxpkw4",
    "titulo": "Colombia busca reducir en 68 % los residuos plásticos y elevar el reciclaje al 59 % para 2040",
    "resumen": "",
@@ -826,6 +828,19 @@
    "destacada": false,
    "primeraVez": "2026-12-04T08:29:39.031Z",
    "titulo_en": "Colombia plans to reduce poorly managed plastic waste by 68% by 2040, with a focus on the circular economy"
+  },
+  {
+   "id": "prensa-1upnksn",
+   "titulo": "El plan con el que Colombia busca reducir los residuos plásticos en los próximos 14 años: el país busca disminuir en un 68 % residuos mal gestionados",
+   "resumen": "",
+   "fecha": "2026-12-03T14:47:06.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.dSCP7J1KHjoJZAoYE7p8Yw&pid=News",
+   "credito": "© El Tiempo on MSN",
+   "enlace": "https://www.msn.com/es-co/noticias/otras/el-plan-con-el-que-colombia-busca-reducir-los-residuos-pl%C3%A1sticos-en-los-pr%C3%B3ximos-14-a%C3%B1os-el-pa%C3%ADs-busca-disminuir-en-un-68-residuos-mal-gestionados/ar-AA2iOU9D",
+   "fuente": "El Tiempo on MSN",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-13T08:29:31.502Z"
   },
   {
    "id": "prensa-1wymnsy",
@@ -3067,6 +3082,12 @@
     "pagina": "https://www.wwf.org.co/"
    },
    {
+    "img": "https://wwflac.awsassets.panda.org/img/original/jaguar-felinos-colombia.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402653/Programa-Nacional-de-Felinos-en-Colombia"
+   },
+   {
     "img": "https://wwflac.awsassets.panda.org/img/fotografi-a-aerea-rio-igara-parana-en-la-chorrera--1---1-_796957.webp",
     "credito": "© WWF Colombia",
     "alt": "",
@@ -3509,14 +3530,8 @@
     "credito": "© WWF Colombia",
     "alt": "slider",
     "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/wwd_cabezote_landing_sabiduria_salvaje_745183.jpg",
-    "credito": "© Sabiduría Salvaje",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-10T04:31:10.990Z"
+  "actualizado": "2026-12-13T08:29:31.502Z"
  }
 }
