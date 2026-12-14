@@ -1,28 +1,27 @@
 {
- "actualizado": "2026-12-13T08:29:31.502Z",
- "actualizadoBogota": "13 de diciembre de 2026 a las 3:29 a. m.",
+ "actualizado": "2026-12-14T00:05:00.606Z",
+ "actualizadoBogota": "13 de diciembre de 2026 a las 7:05 p. m.",
  "fuentes": {
   "fotosInicio": 5,
   "wwfInicio": 3,
   "wwfNoticias": 3,
   "wwfRSS": 20,
-  "prensa": 21,
+  "prensa": 22,
   "prensaBing": 12,
   "prensaAmbiente": 12,
-  "notasAbiertas": 1,
+  "notasAbiertas": 0,
   "fotosPrensa": 9,
-  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 5,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
+   "www.wwf.org.co": "api.allorigins.win",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 40
+  "segundos": 21
  },
  "wwf": [
   {
@@ -36,7 +35,9 @@
    "fuente": "WWF Colombia",
    "tipo": "wwf",
    "destacada": false,
-   "primeraVez": "2026-12-13T08:29:31.502Z"
+   "primeraVez": "2026-12-13T08:29:31.502Z",
+   "titulo_en": "Colombia presented the program for the conservation of wild cats",
+   "resumen_en": "<a href=\"http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402653\" target=\"_blank\"><img src=\"//wwflac.awsassets.panda.org/img/jaguar_en_el_agua_774471.jpg\" width=\"10%\" height=\"auto\" border=\"0\" align=\"left\" hspace=\"4\" vspace=\"2\"/><h1>Colombia presented the prog…"
   },
   {
    "id": "wwf-402653",
@@ -44,13 +45,15 @@
    "resumen": "Para el 2050, se busca proteger las poblaciones de estos animales y los paisajes de los que ...",
    "fecha": "2026-12-10T17:00:00.000Z",
    "imagen": "https://wwflac.awsassets.panda.org/img/original/jaguar-felinos-colombia.png",
-   "credito": "© WWF",
+   "credito": "© Brent Chambes",
    "enlace": "https://www.wwf.org.co/?402653/Programa-Nacional-de-Felinos-en-Colombia",
    "fuente": "WWF Colombia",
    "tipo": "wwf",
    "destacada": false,
    "primeraVez": "2026-12-13T08:29:31.502Z",
-   "fotoRevisada": true
+   "fotoRevisada": true,
+   "titulo_en": "Colombia presented the program for the conservation of wild cats",
+   "resumen_en": "By 2050, the goal is to protect the populations of these animals and the landscapes they ..."
   },
   {
    "id": "wwf-7njyuo",
@@ -623,7 +626,7 @@
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
    "resumen": "",
-   "fecha": "2026-12-12T06:03:38.000Z",
+   "fecha": "2026-12-13T01:48:46.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
@@ -840,7 +843,8 @@
    "fuente": "El Tiempo on MSN",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-13T08:29:31.502Z"
+   "primeraVez": "2026-12-13T08:29:31.502Z",
+   "titulo_en": "Colombia's plan to reduce plastic waste over the next 14 years: The country aims to cut poorly managed waste by 68%"
   },
   {
    "id": "prensa-1wymnsy",
