@@ -1,27 +1,25 @@
 {
- "actualizado": "2026-12-14T00:05:00.606Z",
- "actualizadoBogota": "13 de diciembre de 2026 a las 7:05 p. m.",
+ "actualizado": "2026-12-15T11:55:23.661Z",
+ "actualizadoBogota": "15 de diciembre de 2026 a las 6:55 a. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 22,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 23,
   "prensaBing": 12,
   "prensaAmbiente": 12,
   "notasAbiertas": 0,
-  "fotosPrensa": 9,
+  "fotosPrensa": 8,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 5,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 4,
   "rutas": {
-   "www.wwf.org.co": "api.allorigins.win",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 21
+  "segundos": 36
  },
  "wwf": [
   {
@@ -622,6 +620,62 @@
   }
  ],
  "prensa": [
+  {
+   "id": "prensa-15wp6c6",
+   "titulo": "Expedición científica Pacífico: Bocas de Sanquianga",
+   "resumen": "",
+   "fecha": "2026-12-15T06:20:32.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkZBTzJIcHRXS0NkY2o4SDg3azFiQkNTeC1GU01NemliS1dpSHFSeElIVnJlY2oyTHNILW94WnlSVDNOb0NHX01aZlJQREtsZnVMQlFLZ0gxUGZwRUMtTzJFdG1tdmphTmdEb2ZZdDVpSTVZV2Q4YUJrck9PTTBpV01QQkh6ak5UMTZFX2t6b3g3LWIxd21LWjQ4MnJPZ2ZhQlk2S2ljMVJjQQ?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T11:55:23.661Z",
+   "titulo_en": "Pacific scientific expedition: Bocas de Sanquianga"
+  },
+  {
+   "id": "prensa-bho8dd",
+   "titulo": "Edad y crecimiento del mero del Pacifico",
+   "resumen": "",
+   "fecha": "2026-12-15T06:20:32.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQk9rU3ZNSm81OGM1YjJHREZlbFQza21HcGI5LUNQeVloSk1MbTh1VHhHVWdIZkVrZlIwanJYX1FYRnVXbFgzSFkzckdnMFRoeXp1clp2NE1PcV9vZUcwLUdhWDFSejJnQUFQMllKZzVnWjhIdjhpNmEzaFd5MHlTUUxoUkw2a3MwLUg5U3NjWGdYUlRaNkZxVlNvU1k?oc=5",
+   "fuente": "WWF Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T11:55:23.661Z",
+   "titulo_en": "Age and growth of Pacific grouper"
+  },
+  {
+   "id": "prensa-15mx9u3",
+   "titulo": "Tips para vivir una Navidad amigable con el medioambiente",
+   "resumen": "",
+   "fecha": "2026-12-15T05:02:05.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2hObnAwUWdIRThXdEp5aVh1eFdtNzJrbnZnNV9id2FkRW41V1ZmMkZRZXZQaU0xSXFJd3dXWWFJaUxZRmZIX3RMVVYtRVZreDNkd2pOaTFTY1R2Y2wycDJlbzAtZF96TUdTUTBrTjR2U3Z1elE4OXlocFo2aGdVaTVhVnhtZUxvZWgzVTBBcjFlUVlhT19MMWk2aW9yVVBxbnUzODNn?oc=5",
+   "fuente": "ELHERALDO.CO",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T11:55:23.661Z",
+   "titulo_en": "Tips to live an environmentally friendly Christmas"
+  },
+  {
+   "id": "prensa-127sf73",
+   "titulo": "¿Cómo tener una Navidad sostenible? 5 consejos de WWF",
+   "resumen": "",
+   "fecha": "2026-12-14T16:40:08.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVBIYndPbGNRT1djQ3RIc054M1JwaWdpdnoyUVFpVzF5dHE0UTdZZ240ZWRGWElzV0VsblROdWtkRjhuOTJhcFotNDRNWkFOLXhPSjJaMFMyVWJrblp3RVhfQW9aY19Ed29FUkl2TE9JbkNmdFR0M19VN3pmd1EyR0VCaS1nNFloaGtiQTdHVQ?oc=5",
+   "fuente": "Canal Capital",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-15T11:55:23.661Z",
+   "titulo_en": "How to have a sustainable Christmas? 5 tips from WWF"
+  },
   {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
@@ -1656,62 +1710,6 @@
    "destacada": false,
    "primeraVez": "2026-11-18T19:19:03.472Z",
    "titulo_en": "Bolivia and WWF sign a memorandum to promote a Permanent Financing Program for its"
-  },
-  {
-   "id": "prensa-1voz1c7",
-   "titulo": "Bolivia y WWF se unen para recaudar fondos destinados a la conservación de áreas protegidas",
-   "resumen": "",
-   "fecha": "2026-10-27T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQzJrUmxoTVJfbjZHeDZYLTAwTXhHNmF2bmRLazQ4R2V1TU0xUmxiNVc3QUhOcTNtX1JqTjAzeUI5alVuemdnZG5xQ2QtYk1vaFpheDY3aW1LWjRkTjAxUGUxUVB2YzZ1dDJnQjRoMmJrNkpQSW9PaFh3TF8yYy0ySWF2N050NTlwUGFjdDlSZlJseGlpYWhjTXhJWUtaek9KSmRYYXo3MWU5ekt0WWJUMUNwdGFmUQ?oc=5",
-   "fuente": "eju.tv",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-18T19:19:03.472Z",
-   "titulo_en": "Bolivia and WWF join forces to raise funds for the conservation of protected areas"
-  },
-  {
-   "id": "prensa-ws3nu0",
-   "titulo": "Incendios forestales en Colombia: restaurar los ecosistemas va más allá de sembrar árboles",
-   "resumen": "",
-   "fecha": "2026-10-26T18:12:43.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.XVtzBxTRrTqTDRXMM22hNw&pid=News",
-   "credito": "© NTN24",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkViV2ZCMHlLY2ZUY0h5YVN1TTRUM285T211Nno1LUNKaUg2bFZ5czJPUmg4Z0RFZ3F1RnRzbHcyaFZZNHA5Tl9IMVNqSG9mTjlwUU13NmVoNkRKMnFqVmI4dGxfN3c4cG83UVl0TnE5TUV3NEhEN0ZFVklsbmV5UjQwTWVrczdFbFlaR2dQTmQzTUMwRDQ5SlJqeWxOU19SbTVRMjg3OVo1QVAxTmtLcmxOTFppZ2hIbHRObXp4eDE3ZFM1Vlc5NlZKd2cyR2l4Rk9sctIB1AFBVV95cUxNNkViV2ZCMHlLY2ZUY0h5YVN1TTRUM285T211Nno1LUNKaUg2bFZ5czJPUmg4Z0RFZ3F1RnRzbHcyaFZZNHA5Tl9IMVNqSG9mTjlwUU13NmVoNkRKMnFqVmI4dGxfN3c4cG83UVl0TnE5TUV3NEhEN0ZFVklsbmV5UjQwTWVrczdFbFlaR2dQTmQzTUMwRDQ5SlJqeWxOU19SbTVRMjg3OVo1QVAxTmtLcmxOTFppZ2hIbHRObXp4eDE3ZFM1Vlc5NlZKd2cyR2l4Rk9scg?oc=5",
-   "fuente": "NTN24",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-26T20:41:40.602Z",
-   "titulo_en": "Colombia Wildfires: Restoring Ecosystems Goes Beyond Planting Trees"
-  },
-  {
-   "id": "prensa-138n5fp",
-   "titulo": "Colombia albergará cumbre internacional sobre transición energética",
-   "resumen": "",
-   "fecha": "2026-10-26T13:13:42.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHN5Ykt3TGkwTm5kdnFpTmRFdjhKU3pUQlNmQUUxN3VCd0ZWeUVtN0l5OVhQOWZ2cV9RYzlTRUNKdXFrYkwtb2loWmhJMzFka285LVEwQ29hN1UzTEFOVm16T2RseGRkeVdUZnNUVlNrSmZmaXA4SjVGaFlNRGJuRFpxMzNUaUJxVVNUam9iaWtrU1Y2czlkUE8yaHRqOGJ1TDZFdnhPMm50OVFL?oc=5",
-   "fuente": "Diario del Sur",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-27T05:27:51.722Z",
-   "titulo_en": "Colombia to host international summit on energy transition"
-  },
-  {
-   "id": "prensa-1b5wtyl",
-   "titulo": "COP17: la pausa del liderazgo de América Latina y el Caribe en las negociaciones de biodiversidad",
-   "resumen": "",
-   "fecha": "2026-10-25T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjE0MlE1WjItS3QxUnZUcU5qeV81YzNIX0pkVXhja2REWGJMbHRMblZORG42NTI0Umd5ejBxVkk0YnVLejljWHR2RndOaktvaURqd1h5S2hEemdzZXFTWXB2eXR6N09ta3NfMFlPRVAxWUZZMlpCU0ZrYklablE1VVlEbGh3LWY0YlRjbGxLaDVPYzU5UUpwZ0prNmozN0U0U0xaRnR3aHBOTXRSV0N4MWUwUmZ6aGFrSmxFQ0s0cEdRTnRVYUdtRG8wVlluM0JNLUlabEZIMExfa0FjY3E40gHzAUFVX3lxTFBCdmF0b0hUa0I3d0xZamVwY2NOZHZmM1ZaWVRVUWpmQnJyOVpTbW5VNTdTbEZwQmxIZTZJN2xRa1B3ck9USmhraV84eC1WT09KZFd1ZVU3aWpkYVp4cVpRa1lLZmJyS3NRUUZoWkltQjkxQWNpZDl3UGotXzNXb01zRlRXZ201eEUtblVPa09wMk11cXVIYklrVDJhbkxZZ0ZSWE5aUi1fWkxFTTdCQ05XZmNrYUQ1a0hReDdqTFltVm5nNW1JTkZmeHR5ckpqTHhCdTFPYkxXN3BsRWllSDdRYkU4S3J1andTWU1PSFVfZno4NA?oc=5",
-   "fuente": "EL PAÍS",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-28T00:22:27.903Z",
-   "titulo_en": "COP17: Latin America and the Caribbean leadership pause in biodiversity negotiations"
   }
  ],
  "videos": [
