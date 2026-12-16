@@ -1,27 +1,25 @@
 {
- "actualizado": "2026-12-16T05:48:10.606Z",
- "actualizadoBogota": "16 de diciembre de 2026 a las 12:48 a. m.",
+ "actualizado": "2026-12-16T16:56:58.269Z",
+ "actualizadoBogota": "16 de diciembre de 2026 a las 11:56 a. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 24,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 23,
   "prensaBing": 12,
-  "prensaAmbiente": 13,
+  "prensaAmbiente": 11,
   "notasAbiertas": 0,
   "fotosPrensa": 8,
-  "paginasConFoto": 28,
   "fotosGaleria": 80,
-  "videosCanal": "error: no encontré el canal",
-  "traducciones": 0,
+  "videosCanal": 24,
+  "traducciones": 6,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
-   "www.bing.com": "directo"
+   "www.bing.com": "directo",
+   "www.youtube.com": "directo"
   },
-  "segundos": 51
+  "segundos": 44
  },
  "wwf": [
   {
@@ -633,7 +631,8 @@
    "fuente": "Página10",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-16T05:48:10.606Z"
+   "primeraVez": "2026-12-16T05:48:10.606Z",
+   "titulo_en": "34 scientists in Sanquianga: The study that reveals Nariño's marine wealth"
   },
   {
    "id": "prensa-1gh1gij",
@@ -646,7 +645,8 @@
    "fuente": "IFM Noticias",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-16T05:48:10.606Z"
+   "primeraVez": "2026-12-16T05:48:10.606Z",
+   "titulo_en": "Colombia plans to reduce poorly managed plastic waste by 68% by 2040"
   },
   {
    "id": "prensa-15wp6c6",
@@ -773,6 +773,20 @@
    "destacada": false,
    "primeraVez": "2026-12-10T20:42:06.436Z",
    "titulo_en": "Colombia presents roadmap to reduce poorly managed waste and increase recycling from 13% to 59%"
+  },
+  {
+   "id": "prensa-1umly7p",
+   "titulo": "Dicen que La Lindosa es muy lindosa… y estas imágenes lo comprueban 🥺",
+   "resumen": "",
+   "fecha": "2026-12-10T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLW10bEpNZE95eHFHVllCZkFXbC1yNzFvQjZEaTBic180WjR4c0JpaWpPSnRjTHI1VnhRLUFrYWpqaDg5XzRvemllVlZzYVRHNmkybFVqbExUVHRCdnZBQzlFcFVfdXVMaXluNFlxSmNVUjJ0QllRakhPRko2T0RWbmlHM1NkaVhWRDBlcGRRdEh0YktaZzZqbnJLSGFXOWRPZUsxT05fbzBfbXZT?oc=5",
+   "fuente": "Banrepcultural",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-16T16:56:58.269Z",
+   "titulo_en": "They say that La Lindosa is very beautiful… and these pictures prove it 🥺"
   },
   {
    "id": "prensa-1p44nhf",
@@ -997,6 +1011,20 @@
    "destacada": false,
    "primeraVez": "2026-11-30T23:14:21.442Z",
    "titulo_en": "The EPM Group will bring together experts to discuss the sustainable future of regions"
+  },
+  {
+   "id": "prensa-1q8ne7u",
+   "titulo": "Ven a conocer y conservar el humedal del Brazo del Este el domingo 13 de diciembre de 2026, Utrera Sevilla",
+   "resumen": "",
+   "fecha": "2026-11-27T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXpuSEZUZVgxd0Y4UFd1Y2VOazk1cXNJS1FZNy1qVl9HeUFyVlBnTzdUeElIZEkycFMwQmk5S1lhbExqRERoVG0yT2xYZEt1UE5BMHF4aEU1Uy1HTnRWR3ZfMEM3T1Y3UG55bThGWXZOeWYzQnFNWWZsbEgzbDR2YjZWYnNHa0hGblR2QlB2Y2tOWUxrLWxXYXZsdFFpM1d2eHVZYTgwN1hKdUM1eXJRTFdpSzlCODB5MUpBT3hWem9WQTczamxj?oc=5",
+   "fuente": "WWF",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-16T16:56:58.269Z",
+   "titulo_en": "Come and discover and help conserve the Brazo del Este wetland on Sunday, December 13, 2026, in Utrera, Seville"
   },
   {
    "id": "prensa-sh0v1d",
@@ -1682,37 +1710,18 @@
    "destacada": false,
    "primeraVez": "2026-11-13T17:04:00.547Z",
    "titulo_en": "COP17: WWF, together with other civil society organizations, warns against diluting the"
-  },
-  {
-   "id": "prensa-1la8vdf",
-   "titulo": "La paradoja ambiental de Colombia: entre los mejores países de América Latina en desempeño ambiental y entre los que más bosque primario pierden",
-   "resumen": "",
-   "fecha": "2026-10-28T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVU43NDVKRG1XQWtiZldSamRXVGQ5OU9jdkpvWnpHeUxreEhEWTQ4MTI4WHpoZWlxTThMYWV6Yl9Oa1dFX1JlY1FXRlZabTBGcU1YV0lpYW42VC00ZllJY0wyQjk0czhhZmhIVHlBeVhodngwSDZnUUFFdXdKd3ZPZk16cFRweG5pdC1ESjBnOHJMWENIek8tQnFSbzQ1MEtDdDgyS243ZUVNWElFTGJIaW11Vm80cFR0WTR5TnhRZXBRQnJnRjVuRG11Z3lDSXFwVEdyWW9jZmJERldoTVhyMjUzSUxGaTkwb2ZRQVJDSVViWWtOSGZSbk8xUXk1MUh2ZjJSejlVcXdhX3ZleEdieHk0bWw3bXptZnhOZW5za2h4Z9IBpwJBVV95cUxOTGEzN0UwbjRiVXU0M0hnX0ZPeGYxanUxN0s4VWd4czh2TWl1UEI3YmN6V1JETVpiek83dFpfVHRWMXgySzVoUnJObzJ6RW5GRDhHd1dERHZJSmZhd0QzX092MlNhNWlPMkhNUGs0V1Fqb1J5VHZQVmFxSy1GbWM5bGdyN0k2cnNCU2xSdkphOWtOdmxUZTdnVjBvUS1LREFQM0dxQVZRa2VVN2FWRENvSXpmS0FKVmZDR25PWXJlY19vN2JDemR6M1Boc0FISDZtYkZXMFhGSnRqME94NjN3aWtGNkItUkJtOTY4dTJHS3BxTFExM29QWkExZmJucE9FYTdRUlRFTnVXNEFUdFJwc1A1c3k5Y2F0eTFFMzFmUDFVNklLQ2lB?oc=5",
-   "fuente": "El Tiempo",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-18T19:19:03.472Z",
-   "titulo_en": "Colombia's environmental paradox: among the best-performing countries in Latin America in terms of environmental performance and among those that lose the most primary forest"
-  },
-  {
-   "id": "prensa-uo5jig",
-   "titulo": "+CTG 2026 pone a la industria creativa frente a sus dicotomías",
-   "resumen": "",
-   "fecha": "2026-10-28T00:56:19.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlFEb2tkVlA3VGlaZlF5Yzc0MWZWYi15QVd6VFBkal9acFNmTUpod1RSSlFhQkhVd05BTnZnSVFvUXBvN0oyZmlPODZGU3RFME5JcFhZbFNaMHVodWo3NjVGSjc5U0lBWURBNml1ZktYMGZYVjdMYmlxZDhtTG9OMDVnYmVWblZwbE1Vck9XQl8wbTFfbGFfQnRmdXFkZWJsX3ZhWDYtamlGZHpSYXdWWkdGMngxVmvSAbcBQVVfeXFMTkZRRG9rZFZQN1RpWmZReWM3NDFmVmIteUFXelRQZGpfWnBTZk1KaHdUUkpRYUJIVXdOQU52Z0lRb1FwbzdKMmZpTzg2RlN0RTBOSXBYWWxTWjB1aHVqNzY1Rko3OVNJQVlEQTZpdWZLWDBmWFY3TGJpcWQ4bUxvTjA1Z2JlVm5WcGxNVXJPV0JfMG0xX2xhX0J0ZnVxZGVibF92YVg2LWppRmR6UmF3VlpHRjJ4MVZr?oc=5",
-   "fuente": "Revista PYM",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-10-30T01:46:22.345Z",
-   "titulo_en": "+CTG 2026 puts the creative industry in front of its dichotomies"
   }
  ],
  "videos": [
+  {
+   "id": "0NvtEhat3xM",
+   "titulo": "¿Por qué está haciendo tanto calor en Bogotá? 🥵 ☀️",
+   "resumen": "En la capital estamos acostumbrados a los cambios de temperatura en esta época del año, sin embargo cada año parecen más extremos… ¿Por qué? Y ¿Qué lo agrava?",
+   "fecha": "2026-12-16T14:27:28+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Why is it so hot in Bogotá? 🥵 ☀️",
+   "resumen_en": "In the capital, we are used to temperature changes at this time of year, but every year they seem more extreme… Why? And what makes it worse?"
+  },
   {
    "id": "w938AZe0FUY",
    "titulo": "¿Por qué son tan importantes los felinos salvajes en Colombia? 🐆🐆🐆",
@@ -1973,15 +1982,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Jenny | Before and After Conservation | WWF Colombia",
    "resumen_en": "Jenny Espitia is a resident of the PNN Farallones de Cali with an initiative dedicated to the restoration of native forests, as well as local recognition for her contributions to the preservation of species and ecosystem"
-  },
-  {
-   "id": "hMc49QcSZTc",
-   "titulo": "The Story of Ovidio | Before and After Conservation | WWF Colombia",
-   "resumen": "Ovidio Ledesma, who after years of dedicating himself to hunting and logging, ended up becoming a forest ranger in Planes de San Rafael for over 20 years. Today, he is the caretaker of a private reserve, from where he pr",
-   "fecha": "2023-10-12T19:21:57+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "The Story of Ovid | Before and After Conservation | WWF Colombia",
-   "resumen_en": "Ovidio Ledesma, who after years of dedicating himself to hunting and logging, ended up becoming a forest ranger in Planes de San Rafael for over 20 years. Today, he is the caretaker of a private reserve, from where he pr"
   }
  ],
  "media": {
