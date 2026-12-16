@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-16T16:56:58.269Z",
- "actualizadoBogota": "16 de diciembre de 2026 a las 11:56 a. m.",
+ "actualizado": "2026-12-16T23:23:37.264Z",
+ "actualizadoBogota": "16 de diciembre de 2026 a las 6:23 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 23,
+  "prensa": 24,
   "prensaBing": 12,
   "prensaAmbiente": 11,
   "notasAbiertas": 0,
   "fotosPrensa": 8,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 6,
+  "traducciones": 1,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 44
+  "segundos": 38
  },
  "wwf": [
   {
@@ -621,6 +621,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-16T23:07:35.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
+  },
+  {
    "id": "prensa-1d34oy2",
    "titulo": "34 científicos en Sanquianga: el estudio que devela la riqueza marina de Nariño",
    "resumen": "",
@@ -703,20 +717,6 @@
    "destacada": false,
    "primeraVez": "2026-12-15T11:55:23.661Z",
    "titulo_en": "How to have a sustainable Christmas? 5 tips from WWF"
-  },
-  {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-13T01:48:46.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T10:50:16.560Z",
-   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
   },
   {
    "id": "prensa-1wg7fd7",
@@ -815,6 +815,20 @@
    "destacada": false,
    "primeraVez": "2026-12-12T19:59:13.805Z",
    "titulo_en": "Nearly 1,500 images participated in the Environmental Photography Contest: these are the winners"
+  },
+  {
+   "id": "prensa-1pqxnle",
+   "titulo": "El 2026 en Imágenes: El Trabajo de WWF a Través de Fotografías",
+   "resumen": "",
+   "fecha": "2026-12-08T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFBnd0JkN3hQV1RjUU01WVJtUjU3SkZWckNteGFIaVRnazZ0dFhacDRBZXl5RjdxZlhEaFdkWWE4X3FlRFYxWmJmZEhSX2JHOWVZaTItWEllVTRGWG1YZmh0R0dXblFBOGx2QW50MzM0VS12eEVaNXo3dmFqVy1QM3U0RVFraG1CNng0?oc=5",
+   "fuente": "World Wildlife Fund",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-16T23:23:37.264Z",
+   "titulo_en": "2026 in Pictures: WWF's Work Through Photographs"
   },
   {
    "id": "prensa-ni379e",
@@ -1696,20 +1710,6 @@
    "destacada": false,
    "primeraVez": "2026-10-29T09:42:58.565Z",
    "titulo_en": "CHV-001-C836 - Conduct feasibility study for Bengo Cacao Amazonico II project"
-  },
-  {
-   "id": "prensa-1yroils",
-   "titulo": "COP17: WWF junto a otras organizaciones de la sociedad civil advierte que no deben diluirse los",
-   "resumen": "",
-   "fecha": "2026-10-28T16:20:55.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc1VBMVEwZDRad0k3OEVEaTJ3N184N1hsMWVLY2d4ZzVnN0dKb3JxYld2NWpLNUpveTZNT19zUUN6ME1WVVYzemNZenpkbmU1Z0JLbEFkVEZmS0JhMHBQV1F2WmVEQWM5azBWaDJqdVpZYUZjcFlDU2ZqR1UyeWtsdlVicmljSEg0czdQbHZ6M2tDSWFsQUZFOC1yRUg5QkhVUTN1ZDlrOEdSdHZHRGtqQ2s1REx3QlQ2bU4xZzFab0tDTTI2Mk16cVBhSXdqaUo3cU1tY3FWbVdWelFJckowM0E2Q2tBTDN4c050d01kUGFmR3R1WFVsUFJZVFhxazNqM0E?oc=5",
-   "fuente": "WWF Perú",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-13T17:04:00.547Z",
-   "titulo_en": "COP17: WWF, together with other civil society organizations, warns against diluting the"
   }
  ],
  "videos": [
