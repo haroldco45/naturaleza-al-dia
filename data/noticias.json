@@ -1,26 +1,25 @@
 {
- "actualizado": "2026-12-17T03:27:33.478Z",
- "actualizadoBogota": "16 de diciembre de 2026 a las 10:27 p. m.",
+ "actualizado": "2026-12-17T10:26:52.452Z",
+ "actualizadoBogota": "17 de diciembre de 2026 a las 5:26 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 23,
+  "prensa": 21,
   "prensaBing": 12,
-  "prensaAmbiente": 12,
+  "prensaAmbiente": 10,
   "notasAbiertas": 0,
-  "fotosPrensa": 8,
+  "fotosPrensa": 7,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 2,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 1,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 23
+  "segundos": 34
  },
  "wwf": [
   {
@@ -874,17 +873,17 @@
    "titulo_en": "New offensive against plastic pollution"
   },
   {
-   "id": "prensa-1uavm87",
+   "id": "prensa-yqnmy5",
    "titulo": "Trazan hoja de ruta 2040 de Acción de Plásticos en Colombia",
    "resumen": "",
-   "fecha": "2026-12-06T16:00:00.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.OXJ1JmsmPTXIeHwh5pV3ZQ&pid=News",
-   "credito": "© El Nuevo Siglo",
-   "enlace": "https://www.elnuevosiglo.com.co/bienestar/trazan-hoja-de-ruta-2040-de-accion-de-plasticos-en-colombia",
+   "fecha": "2026-12-07T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFlmWWthZmlWZ0xsemhJWHg4X2lRY2JUVkRRbmc4MDBZamhINlhXS1ZiRHVvZGp1ZURjY0FjMDVqenBZaWZZaW43ZHdIcTZzVzRqNk9mUHBWTXdSV0pyeGFYSU1kUHRLMUZfMkNORHZMUC1kUWpjdU1PVXNyVlE1eExKUzhsOG9GRGZ0aTdRczB3NTVOanYtYTdCcmlPVHVJZ0o0?oc=5",
    "fuente": "El Nuevo Siglo",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-08T03:43:28.314Z",
+   "primeraVez": "2026-12-17T10:26:52.452Z",
    "titulo_en": "They draw up a 2040 roadmap for Plastics Action in Colombia"
   },
   {
