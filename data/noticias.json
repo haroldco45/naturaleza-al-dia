@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17T10:26:52.452Z",
- "actualizadoBogota": "17 de diciembre de 2026 a las 5:26 a. m.",
+ "actualizado": "2026-12-17T16:52:19.148Z",
+ "actualizadoBogota": "17 de diciembre de 2026 a las 11:52 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 21,
+  "prensa": 20,
   "prensaBing": 12,
   "prensaAmbiente": 10,
   "notasAbiertas": 0,
@@ -13,13 +13,13 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
+  "traducciones": 0,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 34
+  "segundos": 14
  },
  "wwf": [
   {
@@ -887,6 +887,20 @@
    "titulo_en": "They draw up a 2040 roadmap for Plastics Action in Colombia"
   },
   {
+   "id": "prensa-bjjpda",
+   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
+   "resumen": "",
+   "fecha": "2026-12-05T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2Ewc3JIcG9idEFTTHc3N1RMMEFJRV9sQ1VSRzFxMnFnODJkaHZEb0N2VHpvaEFUWTk0aEJIVW5FdDZrRlpuTU84T3ZOTEdPbkxEeWJuUEVRdV9TazkwdWV3cUU5S09LTWlod25LeUJOdDdFTUJfTVg1aUJtNzFsT1V1eEtMZw?oc=5",
+   "fuente": "Diario del Sur",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-05T08:17:22.010Z",
+   "titulo_en": "WHAT IS IT LIKE TO TAKE PART IN A SCIENTIFIC EXPEDITION?"
+  },
+  {
    "id": "prensa-1qwuq1j",
    "titulo": "Residuos plásticos: meta de circularidad al 2040",
    "resumen": "",
@@ -899,20 +913,6 @@
    "destacada": false,
    "primeraVez": "2026-12-05T08:17:22.010Z",
    "titulo_en": "Plastic waste: Circularity target by 2040"
-  },
-  {
-   "id": "prensa-bjjpda",
-   "titulo": "¿CÓMO SE VIVE UNA EXPEDICIÓN CIENTÍFICA?",
-   "resumen": "",
-   "fecha": "2026-12-05T00:06:17.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2Ewc3JIcG9idEFTTHc3N1RMMEFJRV9sQ1VSRzFxMnFnODJkaHZEb0N2VHpvaEFUWTk0aEJIVW5FdDZrRlpuTU84T3ZOTEdPbkxEeWJuUEVRdV9TazkwdWV3cUU5S09LTWlod25LeUJOdDdFTUJfTVg1aUJtNzFsT1V1eEtMZw?oc=5",
-   "fuente": "Diario del Sur",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-05T08:17:22.010Z",
-   "titulo_en": "WHAT IS IT LIKE TO TAKE PART IN A SCIENTIFIC EXPEDITION?"
   },
   {
    "id": "prensa-bq5683",
