@@ -1,27 +1,60 @@
 {
- "actualizado": "2026-12-18T00:55:47.440Z",
- "actualizadoBogota": "17 de diciembre de 2026 a las 7:55 p. m.",
+ "actualizado": "2026-12-18T13:14:15.149Z",
+ "actualizadoBogota": "18 de diciembre de 2026 a las 8:14 a. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
   "prensa": 20,
   "prensaBing": 12,
   "prensaAmbiente": 10,
-  "notasAbiertas": 0,
+  "notasAbiertas": 1,
   "fotosPrensa": 7,
-  "paginasConFoto": 0,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 4,
   "rutas": {
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 34
+  "segundos": 33
  },
  "wwf": [
+  {
+   "id": "wwf-7nk0za",
+   "titulo": "Sabanas y pastizales: &#191;por qu&#233; el mundo vuelve a poner su mirada en estos ecosistemas?",
+   "resumen": "<a href=\"http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402830\" target=\"_blank\"><img src=\"//wwflac.awsassets.panda.org/img/sabanasypastizales_812394.webp\" width=\"10%\" height=\"auto\" border=\"0\" align=\"left\" hspace=\"4\" vspace=\"2\"/><h1>Sabanas y pastizales: &#191;…",
+   "fecha": null,
+   "imagen": "",
+   "credito": "",
+   "enlace": "http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402830",
+   "fuente": "WWF Colombia",
+   "tipo": "wwf",
+   "destacada": false,
+   "primeraVez": "2026-12-18T13:14:15.149Z",
+   "titulo_en": "Savannas and grasslands: why is the world turning its attention to these ecosystems again?",
+   "resumen_en": "<a href=\"http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402830\" target=\"_blank\"><img src=\"//wwflac.awsassets.panda.org/img/sabanasypastizales_812394.webp\" width=\"10%\" height=\"auto\" border=\"0\" align=\"left\" hspace=\"4\" vspace=\"2\"/><h1>Savannas and grasslands:…"
+  },
+  {
+   "id": "wwf-402830",
+   "titulo": "Sabanas y pastizales: ¿por qué el mundo vuelve a poner su mirada en estos ecosistemas?",
+   "resumen": "Cubren cerca del 54 % de la superficie terrestre, albergan una enorme biodiversidad y son ...",
+   "fecha": "2026-12-16T17:00:00.000Z",
+   "imagen": "https://wwfeu.awsassets.panda.org/img/wwf_logo_750_x_600_741023.jpg",
+   "credito": "© WWF",
+   "enlace": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales",
+   "fuente": "WWF Colombia",
+   "tipo": "wwf",
+   "destacada": false,
+   "primeraVez": "2026-12-18T13:14:15.149Z",
+   "fotoRevisada": true,
+   "titulo_en": "Savannas and grasslands: why is the world turning its attention to these ecosystems again?",
+   "resumen_en": "They cover about 54% of the earth's surface, host enormous biodiversity and are..."
+  },
   {
    "id": "wwf-7njzjp",
    "titulo": "Colombia present&#243; el programa por la conservaci&#243;n de los felinos silvestres",
@@ -620,20 +653,6 @@
   }
  ],
  "prensa": [
-  {
-   "id": "prensa-ne6rr0",
-   "titulo": "Sabanas y pastizales: ¿por qué el mundo vuelve a poner su mirada en estos ecosistemas?",
-   "resumen": "",
-   "fecha": "2026-12-17T00:21:49.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObExRek42MzZNc29zU2FzbVF0N193QUJ6RUlXM1g0NzRLZWJrU0l3ZmI0aXRpMGN2Rlo0QXp6ZG91RkFrZ3MyNk5fVXFJNWpwMnE2cUREb2FYaXBOT2t0NlpuUGVCZy1zT3UzbGt6aF9PSU4xSlBLanhlcXZ3bmw4SVdB?oc=5",
-   "fuente": "WWF Colombia",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-17T03:27:33.478Z",
-   "titulo_en": "Savannas and grasslands: Why is the world turning its attention back to these ecosystems?"
-  },
   {
    "id": "prensa-147jmn1",
    "titulo": "El monitoreo de biodiversidad para ver y entender mejor a la Amazonía",
@@ -3085,6 +3104,30 @@
     "pagina": "https://www.wwf.org.co/"
    },
    {
+    "img": "https://wwflac.awsassets.panda.org/img/original/sabanas-pastizales-orinoquia.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/oso-hormiguero.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/cultura-y-gente.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales"
+   },
+   {
+    "img": "https://wwflac.awsassets.panda.org/img/original/ganaderiasostenible.png",
+    "credito": "© WWF",
+    "alt": "",
+    "pagina": "https://www.wwf.org.co/?402830/Ano-Internacional-de-las-sabanas-y-pastizales"
+   },
+   {
     "img": "https://wwflac.awsassets.panda.org/img/fotografi-a-aerea-rio-igara-parana-en-la-chorrera--1---1-_796957.webp",
     "credito": "© WWF Colombia",
     "alt": "",
@@ -3509,32 +3552,8 @@
     "credito": "© We4ThePlanet",
     "alt": "slider",
     "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/_dsc4926_745193.jpg",
-    "credito": "© Diana Salazar / WWF-Colombia",
-    "alt": "slider",
-    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/whatsapp_image_2019_09_30_at_4_51_05_pm__1__745195.jpg",
-    "credito": "© WWF Colombia",
-    "alt": "slider",
-    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/colombianos_745194.jpg",
-    "credito": "© WWF Colombia",
-    "alt": "slider",
-    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
-   },
-   {
-    "img": "https://wwflac.awsassets.panda.org/img/wwd_cabezote_landing_sabiduria_salvaje_745183.jpg",
-    "credito": "© Sabiduría Salvaje",
-    "alt": "",
-    "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-16T05:48:10.606Z"
+  "actualizado": "2026-12-18T13:14:15.149Z"
  }
 }
