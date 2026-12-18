@@ -1,27 +1,25 @@
 {
- "actualizado": "2026-12-18T13:14:15.149Z",
- "actualizadoBogota": "18 de diciembre de 2026 a las 8:14 a. m.",
+ "actualizado": "2026-12-18T22:20:25.446Z",
+ "actualizadoBogota": "18 de diciembre de 2026 a las 5:20 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
-  "prensa": 20,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "prensa": 19,
   "prensaBing": 12,
   "prensaAmbiente": 10,
-  "notasAbiertas": 1,
+  "notasAbiertas": 0,
   "fotosPrensa": 7,
-  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 4,
+  "traducciones": 1,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 33
+  "segundos": 35
  },
  "wwf": [
   {
@@ -962,20 +960,6 @@
    "titulo_en": "CODS Analyzes WWF Living Planet Report 2026 - Guest Analyst: Daniel Cadena"
   },
   {
-   "id": "prensa-1jxpkw4",
-   "titulo": "Colombia busca reducir en 68 % los residuos plásticos y elevar el reciclaje al 59 % para 2040",
-   "resumen": "",
-   "fecha": "2026-12-03T19:33:45.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW4xNTdDWkRfZEVYNUNrbm1MTm54bHBFcE16LVFMNjJTRmZ4LWJuTmUtQ21CMU1ZSXZkM1dBUXdIbnY5UnZFYWJhTFBJQ1ZSdFcwaXg4NkZrTk1qb1FYb3VFdkZnSGJ5TFNaQmp3TDRpOFZoVXpsQkJwbXBWU3BNTWY3T3BjYlI3VFFNQ2VpNlczZm5ROEwxWGx0SdIBmwFBVV95cUxPOExJM01vZlo5WTlhZnVhTHcyaXRjLUlMVWc3YnhGMjJEY3lrWHE4V3BtejR3aWZaZFB0S0h1WWszVVp6blBSamd0VWRXVzZoaTNaZXZmSEtkT3dqYWstSHJrTDBBVGdDcHNmcXk5Y05JYkthY3V3dE1nWklfU0V3TUUzNm95dWdZSFZ0cFBjbHVJQ0RxVWpWYWdwYw?oc=5",
-   "fuente": "La FM",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-04T08:29:39.031Z",
-   "titulo_en": "Colombia aims to reduce plastic waste by 68% and increase recycling to 59% by 2040"
-  },
-  {
    "id": "prensa-kacg5q",
    "titulo": "Colombia plantea reducir 68% residuos plásticos mal gestionados para 2040 con enfoque en economía circular",
    "resumen": "",
@@ -1002,6 +986,20 @@
    "destacada": false,
    "primeraVez": "2026-12-13T08:29:31.502Z",
    "titulo_en": "Colombia's plan to reduce plastic waste over the next 14 years: The country aims to cut poorly managed waste by 68%"
+  },
+  {
+   "id": "prensa-1jxpkw4",
+   "titulo": "Colombia busca reducir en 68 % los residuos plásticos y elevar el reciclaje al 59 % para 2040",
+   "resumen": "",
+   "fecha": "2026-12-03T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW4xNTdDWkRfZEVYNUNrbm1MTm54bHBFcE16LVFMNjJTRmZ4LWJuTmUtQ21CMU1ZSXZkM1dBUXdIbnY5UnZFYWJhTFBJQ1ZSdFcwaXg4NkZrTk1qb1FYb3VFdkZnSGJ5TFNaQmp3TDRpOFZoVXpsQkJwbXBWU3BNTWY3T3BjYlI3VFFNQ2VpNlczZm5ROEwxWGx0SdIBmwFBVV95cUxPOExJM01vZlo5WTlhZnVhTHcyaXRjLUlMVWc3YnhGMjJEY3lrWHE4V3BtejR3aWZaZFB0S0h1WWszVVp6blBSamd0VWRXVzZoaTNaZXZmSEtkT3dqYWstSHJrTDBBVGdDcHNmcXk5Y05JYkthY3V3dE1nWklfU0V3TUUzNm95dWdZSFZ0cFBjbHVJQ0RxVWpWYWdwYw?oc=5",
+   "fuente": "La FM",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-04T08:29:39.031Z",
+   "titulo_en": "Colombia aims to reduce plastic waste by 68% and increase recycling to 59% by 2040"
   },
   {
    "id": "prensa-1wymnsy",
@@ -1198,6 +1196,20 @@
    "destacada": false,
    "primeraVez": "2026-11-25T15:57:06.209Z",
    "titulo_en": "WWF calls for more resources to halt the deterioration of the Doñana aquifer"
+  },
+  {
+   "id": "prensa-11reaj0",
+   "titulo": "PNN Serranía de Chiribiquete ahora con 4.268.095 hectáreas y designado Patrimonio Natural y Cultural de la humanidad",
+   "resumen": "",
+   "fecha": "2026-11-19T08:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb3UyQ3RvRHEyNXEzd09vR3ZPd3I2M1dHVDVGMF9lNFJEdk5WZGRYWVEzWmctanVQTjNRYUt3NHhQLS10NnV1Z184d2hzemttT3VjRmRzYjFjQmluYmczSmRIY1ZQU0lmOHg2cmdtU3ZCakxYTUxGTEh3U3RVdXl5VlhfUW1jdTZDbDZfME5yNlBydF9uWGMtaUlOZGIyZ016S0ZQMjhRLWVqeHJuNlozVmFPOTVLY2lrVEN6cVJrNTA0SU1IdURMNlBpT1VLbHRJd3NUTEdqMW9BQ3ZGQVFjUExEdnE5Y1BNSFFKeHpaeVZZNnJEN2hF?oc=5",
+   "fuente": "Parques Nacionales Naturales de Colombia",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-18T22:20:25.446Z",
+   "titulo_en": "Serranía de Chiribiquete National Natural Park now covers 4,268,095 hectares and has been designated a World Natural and Cultural Heritage Site"
   },
   {
    "id": "prensa-1qlttl5",
@@ -1716,20 +1728,6 @@
    "destacada": false,
    "primeraVez": "2026-11-08T13:05:26.995Z",
    "titulo_en": "The marine life corridor linking the planet's poles was presented at COP17"
-  },
-  {
-   "id": "prensa-1gyhf6g",
-   "titulo": "WWF ante el cierre de la COP17: la ambición en biodiversidad debe ir acompañada de acción",
-   "resumen": "",
-   "fecha": "2026-10-30T16:07:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQk9jZlVkWno5TDRxT2dlTm52a281MDc5ajNIdXdWQURfS083c0lGY3RVdUJSdjBTTWNWRU9yQ2NOekh6TkFHbEFoejM1MmlweGdsa245ZVVWbWZTRVpVV1RkYXNEd09jR01YQjFzV3JDUkE5NF9JNXdhOEg1Mm5jbjNSZndTUHdnbE9HSF8wcDBpWVJwMDJaNmwzYkhOVEdEaHA1TjhLbU91UnJ6QXJiQm1WVzk4bjNfbEZ5aDZXWQ?oc=5",
-   "fuente": "WWF Perú",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-09T01:52:21.018Z",
-   "titulo_en": "WWF at the close of COP17: ambition in biodiversity must be accompanied by action"
   }
  ],
  "videos": [
