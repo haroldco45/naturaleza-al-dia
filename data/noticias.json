@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T18:15:34.727Z",
- "actualizadoBogota": "19 de diciembre de 2026 a las 1:15 p. m.",
+ "actualizado": "2026-12-19T21:36:53.114Z",
+ "actualizadoBogota": "19 de diciembre de 2026 a las 4:36 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
@@ -12,14 +12,14 @@
   "fotosPrensa": 7,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 1,
+  "traducciones": 2,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 35
+  "segundos": 31
  },
  "wwf": [
   {
@@ -1732,6 +1732,15 @@
  ],
  "videos": [
   {
+   "id": "4FBIhiSMN6M",
+   "titulo": "Sumapaz y las 32 áreas protegidas de Bogotá",
+   "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \" ",
+   "fecha": "2026-12-19T18:54:41+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Sumapaz and Bogotá's 32 protected areas",
+   "resumen_en": "🌱🌳💧 Thanks to the 32 protected natural areas, we have water reserves and biodiversity, and we can adapt to extreme weather events. How many of them do you know? It's time to join in their conservation! \""
+  },
+  {
    "id": "0NvtEhat3xM",
    "titulo": "¿Por qué está haciendo tanto calor en Bogotá? 🥵 ☀️",
    "resumen": "En la capital estamos acostumbrados a los cambios de temperatura en esta época del año, sin embargo cada año parecen más extremos… ¿Por qué? Y ¿Qué lo agrava?",
@@ -1991,15 +2000,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
    "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible for"
-  },
-  {
-   "id": "hKe4LPgTUww",
-   "titulo": "The Story of Jenny | Before and After Conservation | WWF Colombia",
-   "resumen": "Jenny Espitia is a resident of the PNN Farallones de Cali with an initiative dedicated to the restoration of native forests, as well as local recognition for her contributions to the preservation of species and ecosystem",
-   "fecha": "2023-10-12T19:41:22+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "The Story of Jenny | Before and After Conservation | WWF Colombia",
-   "resumen_en": "Jenny Espitia is a resident of the PNN Farallones de Cali with an initiative dedicated to the restoration of native forests, as well as local recognition for her contributions to the preservation of species and ecosystem"
   }
  ],
  "media": {
