@@ -1,28 +1,25 @@
 {
- "actualizado": "2026-12-21T16:00:00.325Z",
- "actualizadoBogota": "21 de diciembre de 2026 a las 11:00 a. m.",
+ "actualizado": "2026-12-21T22:57:41.953Z",
+ "actualizadoBogota": "21 de diciembre de 2026 a las 5:57 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 18,
-  "prensaBing": 12,
+  "prensaBing": 11,
   "prensaAmbiente": 9,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
-  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 4,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 37
+  "segundos": 27
  },
  "wwf": [
   {
@@ -36,7 +33,9 @@
    "fuente": "WWF Colombia",
    "tipo": "wwf",
    "destacada": false,
-   "primeraVez": "2026-12-21T16:00:00.325Z"
+   "primeraVez": "2026-12-21T16:00:00.325Z",
+   "titulo_en": "Six stories that shaped the 2026 environmental agenda in Colombia and around the world",
+   "resumen_en": "<a href=\"http://originlaccms1.wwf-sites.org/de_interes/noticias/?uNewsID=402856\" target=\"_blank\"><img src=\"//wwflac.awsassets.panda.org/img/diamundialdelagua--1-_786734.jpg\" width=\"10%\" height=\"auto\" border=\"0\" align=\"left\" hspace=\"4\" vspace=\"2\"/><h1>Six news stories that made an impact…"
   },
   {
    "id": "wwf-7nk0za",
@@ -1748,6 +1747,15 @@
  ],
  "videos": [
   {
+   "id": "wWMRajiGqos",
+   "titulo": "Parque Nacional Natural CHINGAZA, joya biológica de Colombia",
+   "resumen": "El Parque Nacional Natural (PNN) Chingaza tiene una extensión de 77.156,55 hectáreas y forma parte del Macizo de Chingaza, un imponente ramal de la Cordillera Oriental. En este 2026 volvió a agregarse en la Lista Verde d",
+   "fecha": "2026-12-21T16:47:05+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Chingaza National Natural Park, Colombia's biological jewel",
+   "resumen_en": "The Chingaza National Natural Park (PNN) covers an area of 77,156.55 hectares and is part of the Chingaza Massif, an imposing spur of the Eastern Cordillera. In 2026, it was once again added to the Green List."
+  },
+  {
    "id": "4FBIhiSMN6M",
    "titulo": "Sumapaz y las 32 áreas protegidas de Bogotá",
    "resumen": "🌱🌳💧 Gracias a las 32 áreas naturales protegidas tenemos reservas de agua, biodiversidad, y nos podemos adaptar a fenómenos climáticos extremos. ¿Cuántas de ellas conoces? ¡Es el momento de unirte a su conservación! \" ",
@@ -2007,15 +2015,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "Promoting Open Innovation: #HeCoInvest, a sustainable business model",
    "resumen_en": "#HeCoInvest is a technological platform that promotes open innovation, integrating environmental conservation and social inclusion into a business model aimed at generating investments with a positive impact in a nature-"
-  },
-  {
-   "id": "G8TJL-qlZ0c",
-   "titulo": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible ",
-   "fecha": "2023-10-12T19:52:57+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "The Story of Elsy | Before and After Conservation | WWF Colombia",
-   "resumen_en": "For over 30 years, Elsy Alvear has dedicated herself to bringing a once barren mountain back to life. Her motivation has been to repair the damage caused by extractive activities that she and her family were responsible for"
   }
  ],
  "media": {
