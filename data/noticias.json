@@ -1,25 +1,24 @@
 {
- "actualizado": "2026-12-21T22:57:41.953Z",
- "actualizadoBogota": "21 de diciembre de 2026 a las 5:57 p. m.",
+ "actualizado": "2026-12-22T11:14:21.721Z",
+ "actualizadoBogota": "22 de diciembre de 2026 a las 6:14 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 18,
-  "prensaBing": 11,
+  "prensa": 17,
+  "prensaBing": 10,
   "prensaAmbiente": 9,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 4,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 0,
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 27
+  "segundos": 34
  },
  "wwf": [
   {
@@ -667,6 +666,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-22T04:57:53.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
+  },
+  {
    "id": "prensa-fwr2xy",
    "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
    "resumen": "",
@@ -679,20 +692,6 @@
    "destacada": false,
    "primeraVez": "2026-12-19T18:15:34.727Z",
    "titulo_en": "Don't spend money on wrapping paper for Christmas gifts: These shopping malls in Bogotá wrap them for free"
-  },
-  {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-19T11:32:43.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T10:50:16.560Z",
-   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
   },
   {
    "id": "prensa-147jmn1",
