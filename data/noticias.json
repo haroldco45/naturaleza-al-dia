@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-22T11:14:21.721Z",
- "actualizadoBogota": "22 de diciembre de 2026 a las 6:14 a. m.",
+ "actualizado": "2026-12-22T23:28:28.264Z",
+ "actualizadoBogota": "22 de diciembre de 2026 a las 6:28 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 17,
-  "prensaBing": 10,
+  "prensaBing": 12,
   "prensaAmbiente": 9,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 0,
@@ -18,7 +19,7 @@
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 34
+  "segundos": 15
  },
  "wwf": [
   {
@@ -809,7 +810,7 @@
    "id": "prensa-1x34v73",
    "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
    "resumen": "",
-   "fecha": "2026-12-11T10:11:02.000Z",
+   "fecha": "2026-12-11T08:00:00.000Z",
    "imagen": "https://www.bing.com/th?id=ONUT.gq3SCfgLasMsSF2VmhH7jw&pid=News",
    "credito": "© Pulzo",
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVNSQnFZZWRIaFRDc1AzOWdGeE04alNiN01BZzRnWl9uZlBxbGlFajVMNEFvUGFPalJ0ZTRDWmhTWjc0dmdMT1d4UDlmTHFHUnZubWZqUGRVRlEtakFvV2hnMHNfenhHTmpUS19UZEFKVUhrdm1rcTJvM05wSVEwLU5xdFJfOGZLRVN6R1k2bl9uMEY0N3ViaU4weFhFRnF6b0lxYXRLYlJNNldIOHREejZ6bkUzMUw5OGxJR1lqRkRIcDcxcjY1cDRRWTnSAdIBQVVfeXFMTi02S2xEVW9KRnRab09qcmVLYUJUb3hERWZrTWY0MWsxaDk3UllBdWt0SGFhWVRnXzVZRkVTcmU0TVhzZEFoRVY1Q1dJYXpIN2hlck9VMDd6anVUNS1YMXlpOTJoazV6cTNJd01nQ0d2WmM3U2JDNnlnb0taa0ZqcXl2ZlZub09BcnMtUHZEZFA4N2dQb285blY1RU9Ca253YmRkbHM0VGgtMDk1dkN2SmxkVWZqYkMzMXRsQ3pLV2dWai14elNLZ1ZiVFFZVGdMcnpR?oc=5",
