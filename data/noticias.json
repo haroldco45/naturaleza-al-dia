@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-22T23:28:28.264Z",
- "actualizadoBogota": "22 de diciembre de 2026 a las 6:28 p. m.",
+ "actualizado": "2026-12-23T18:06:38.259Z",
+ "actualizadoBogota": "23 de diciembre de 2026 a las 1:06 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 17,
+  "prensa": 16,
   "prensaBing": 12,
   "prensaAmbiente": 9,
   "notasAbiertas": 0,
@@ -13,13 +13,14 @@
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 2,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 15
+  "segundos": 38
  },
  "wwf": [
   {
@@ -1747,6 +1748,15 @@
  ],
  "videos": [
   {
+   "id": "hlJ2P5mf66E",
+   "titulo": "¡Gracias por hacer parte de la comunidad Panda este 2026!",
+   "resumen": "Que sean muchos años más haciendo equipo por la naturaleza.",
+   "fecha": "2026-12-23T16:30:58+00:00",
+   "canal": "WWF Colombia",
+   "titulo_en": "Thank you for being part of the Panda community in 2026!",
+   "resumen_en": "Here's to many more years of working together for nature."
+  },
+  {
    "id": "wWMRajiGqos",
    "titulo": "Parque Nacional Natural CHINGAZA, joya biológica de Colombia",
    "resumen": "El Parque Nacional Natural (PNN) Chingaza tiene una extensión de 77.156,55 hectáreas y forma parte del Macizo de Chingaza, un imponente ramal de la Cordillera Oriental. En este 2026 volvió a agregarse en la Lista Verde d",
@@ -2006,15 +2016,6 @@
    "canal": "WWF Colombia",
    "titulo_en": "A Peace-Building Experience With Nature in the Amazon Forest",
    "resumen_en": "The Protected Areas & Peace program is a determined and joint commitment to this recovery of the territory with the help of rural communities and their economic development. Thanks to this process, families have changed"
-  },
-  {
-   "id": "Y_fdynBIm2k",
-   "titulo": "Promoting Open Innovation: #HeCoInvest, a sustainable business model",
-   "resumen": "#HeCoInvest is a technological platform that promotes open innovation, integrating environmental conservation and social inclusion into a business model aimed at generating investments with a positive impact in a nature-",
-   "fecha": "2023-11-10T16:37:51+00:00",
-   "canal": "WWF Colombia",
-   "titulo_en": "Promoting Open Innovation: #HeCoInvest, a sustainable business model",
-   "resumen_en": "#HeCoInvest is a technological platform that promotes open innovation, integrating environmental conservation and social inclusion into a business model aimed at generating investments with a positive impact in a nature-"
   }
  ],
  "media": {
