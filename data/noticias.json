@@ -1,27 +1,24 @@
 {
- "actualizado": "2026-12-24T11:17:39.538Z",
- "actualizadoBogota": "24 de diciembre de 2026 a las 6:17 a. m.",
+ "actualizado": "2026-12-24T17:53:53.198Z",
+ "actualizadoBogota": "24 de diciembre de 2026 a las 12:53 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 16,
   "prensaBing": 11,
   "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
-  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 0,
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 28
+  "segundos": 33
  },
  "wwf": [
   {
@@ -669,20 +666,6 @@
  ],
  "prensa": [
   {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-22T04:57:53.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T10:50:16.560Z",
-   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
-  },
-  {
    "id": "prensa-fwr2xy",
    "titulo": "No gaste en papel para los regalos de Navidad: estos centros comerciales de Bogotá los envuelve gratis",
    "resumen": "",
@@ -809,6 +792,20 @@
    "titulo_en": "The Entrenubes Management Plan defines the route for its conservation"
   },
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-11T10:09:13.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
+  },
+  {
    "id": "prensa-1x34v73",
    "titulo": "Bogotá presenta el nuevo Plan de Manejo para la conservación del Parque Distrital Ecológico de Montaña Entrenubes",
    "resumen": "",
@@ -865,20 +862,6 @@
    "titulo_en": "They say that La Lindosa is very beautiful… and these pictures prove it 🥺"
   },
   {
-   "id": "prensa-1p44nhf",
-   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
-   "resumen": "",
-   "fecha": "2026-12-10T02:57:41.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
-   "credito": "© La Octava",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
-   "fuente": "La Octava",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-10T04:31:10.990Z",
-   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
-  },
-  {
    "id": "prensa-nlbbru",
    "titulo": "Cerca de 1.500 imágenes participaron en el Concurso de Fotografía Ambiental: estos son los ganadores",
    "resumen": "",
@@ -891,6 +874,20 @@
    "destacada": false,
    "primeraVez": "2026-12-12T19:59:13.805Z",
    "titulo_en": "Nearly 1,500 images participated in the Environmental Photography Contest: these are the winners"
+  },
+  {
+   "id": "prensa-1p44nhf",
+   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
+   "resumen": "",
+   "fecha": "2026-12-09T08:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
+   "credito": "© La Octava",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
+   "fuente": "La Octava",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T04:31:10.990Z",
+   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
   },
   {
    "id": "prensa-1pqxnle",
