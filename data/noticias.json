@@ -1,26 +1,27 @@
 {
- "actualizado": "2026-12-23T18:06:38.259Z",
- "actualizadoBogota": "23 de diciembre de 2026 a las 1:06 p. m.",
+ "actualizado": "2026-12-24T11:17:39.538Z",
+ "actualizadoBogota": "24 de diciembre de 2026 a las 6:17 a. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
   "prensa": 16,
-  "prensaBing": 12,
-  "prensaAmbiente": 9,
+  "prensaBing": 11,
+  "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
-  "paginasConFoto": 0,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 2,
-  "errorTraduccion": "google: HTTP 429",
+  "traducciones": 0,
   "rutas": {
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 38
+  "segundos": 28
  },
  "wwf": [
   {
@@ -1049,7 +1050,7 @@
    "id": "prensa-uk1m64",
    "titulo": "Patria Milagro busca reducir en 68% los residuos plásticos mal gestionados a 2040 -",
    "resumen": "",
-   "fecha": "2026-12-02T23:34:06.000Z",
+   "fecha": "2026-12-02T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRZMGliM3JxSHV4Yl9lZExtWHJPa2FtZlN6NVJuRjd5Q2d4UVM0OGpQejhCX3N1TjVQQ3lrd1RYWlFIeFkwOXJ3a1pWdFBVR0Q3Zy1Md1lTbjNqOS11N1VmSGN5RFJPX3FVc2RSUUJBNC0wNW9EeHpsSXU5YmdMaGFXbUE0a1dhQXhrbFFIaF9IY21oS0xtampaQUlyTU01UjNyQ05kMXdRUGR0NnloS3RB?oc=5",
@@ -3568,6 +3569,6 @@
     "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-21T16:00:00.325Z"
+  "actualizado": "2026-12-24T11:17:39.538Z"
  }
 }
