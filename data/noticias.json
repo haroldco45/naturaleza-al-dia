@@ -1,25 +1,26 @@
 {
- "actualizado": "2026-12-28T10:13:11.717Z",
- "actualizadoBogota": "28 de diciembre de 2026 a las 5:13 a. m.",
+ "actualizado": "2026-12-28T21:01:42.938Z",
+ "actualizadoBogota": "28 de diciembre de 2026 a las 4:01 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 12,
   "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensaAmbiente": 7,
   "notasAbiertas": 0,
-  "fotosPrensa": 7,
+  "fotosPrensa": 8,
   "paginasConFoto": 0,
   "fotosGaleria": 80,
   "videosCanal": 24,
-  "traducciones": 0,
+  "traducciones": 1,
+  "errorTraduccion": "google: HTTP 429",
   "rutas": {
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 32
+  "segundos": 36
  },
  "wwf": [
   {
@@ -667,6 +668,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-jhma1e",
+   "titulo": "Colombia: la amenaza del Gobierno de sacar a Caquetá y Putumayo de la Amazonía alerta sobre los intereses extractivos en esos departamentos",
+   "resumen": "",
+   "fecha": "2026-12-28T05:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.XPwkA-OfTutX9-vKbZT_9Q&pid=News",
+   "credito": "© Mongabay",
+   "enlace": "https://es.mongabay.com/2026/12/caqueta-putumayo-amazonia-colombia-plan-de-la-espriella-intereses-extractivos/",
+   "fuente": "Mongabay",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-28T21:01:42.938Z",
+   "titulo_en": "Colombia: The government's threat to remove Caquetá and Putumayo from the Amazon region highlights the extractive interests in these departments"
+  },
+  {
    "id": "prensa-1v66a41",
    "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
    "resumen": "",
@@ -863,20 +878,6 @@
    "titulo_en": "They say that La Lindosa is very beautiful… and these pictures prove it 🥺"
   },
   {
-   "id": "prensa-1p44nhf",
-   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
-   "resumen": "",
-   "fecha": "2026-12-10T02:57:41.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
-   "credito": "© La Octava",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
-   "fuente": "La Octava",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-10T04:31:10.990Z",
-   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
-  },
-  {
    "id": "prensa-nlbbru",
    "titulo": "Cerca de 1.500 imágenes participaron en el Concurso de Fotografía Ambiental: estos son los ganadores",
    "resumen": "",
@@ -889,6 +890,20 @@
    "destacada": false,
    "primeraVez": "2026-12-12T19:59:13.805Z",
    "titulo_en": "Nearly 1,500 images participated in the Environmental Photography Contest: these are the winners"
+  },
+  {
+   "id": "prensa-1p44nhf",
+   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
+   "resumen": "",
+   "fecha": "2026-12-09T08:00:00.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
+   "credito": "© La Octava",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
+   "fuente": "La Octava",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T04:31:10.990Z",
+   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
   },
   {
    "id": "prensa-1pqxnle",
@@ -1729,20 +1744,6 @@
    "destacada": false,
    "primeraVez": "2026-11-24T22:41:49.697Z",
    "titulo_en": "Hidden camera captured a spectacled bear in Manta, Cundinamarca"
-  },
-  {
-   "id": "prensa-185b3im",
-   "titulo": "Los países acuerdan acelerar las medidas para alcanzar las metas de biodiversidad de 2030 en la",
-   "resumen": "",
-   "fecha": "2026-10-31T07:00:00.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORmNuNC1iRk9sa3pMeXlOb2J3Z0JiQUhCMHpsTFZ6RU9sMFpMYXlzVVlSRTY3UzN4R1d5SEZrdDhqZC1Sd0haZm9NTC1CY2FhcHhTT1BsWXgwZFpGelZiLUJ4eS05TUdJeEJKYnhIUF94MlZnWGpZV0RkX25hZUVGd1FzRExBamltTjNING9JaEVJNmVOcFpGblJKU1dKRTh3NU82OG5ac3BlUk5pbDNxSWllVnhINkRKdlFUUTV4SF91R1NkSldTNUlaeFg3djdEMW51UGhfOXdkX00ybGdOV29ab2xmMkt6UGZQNzVWVHpDZFlwUW9NbzhHcTdNMU9EM3hCNGN0ejFTNWhPdVB3Qy12UDc5bnhlQndIeThNMzhBOUJNdU5tQkpuSU9PZGtVczlNUElHMkttVkdsSzVuenk1cDdGd2plYUVfQlBR?oc=5",
-   "fuente": "WWF España",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-11-20T23:55:46.605Z",
-   "titulo_en": "Countries agree to accelerate measures to achieve the 2030 biodiversity goals in the"
   }
  ],
  "videos": [
