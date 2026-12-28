@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T17:58:28.347Z",
- "actualizadoBogota": "27 de diciembre de 2026 a las 12:58 p. m.",
+ "actualizado": "2026-12-28T10:13:11.717Z",
+ "actualizadoBogota": "28 de diciembre de 2026 a las 5:13 a. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 13,
+  "prensa": 12,
   "prensaBing": 12,
-  "prensaAmbiente": 7,
+  "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 7,
   "paginasConFoto": 0,
@@ -19,7 +19,7 @@
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 17
+  "segundos": 32
  },
  "wwf": [
   {
@@ -863,6 +863,20 @@
    "titulo_en": "They say that La Lindosa is very beautiful… and these pictures prove it 🥺"
   },
   {
+   "id": "prensa-1p44nhf",
+   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
+   "resumen": "",
+   "fecha": "2026-12-10T02:57:41.000Z",
+   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
+   "credito": "© La Octava",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
+   "fuente": "La Octava",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-10T04:31:10.990Z",
+   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
+  },
+  {
    "id": "prensa-nlbbru",
    "titulo": "Cerca de 1.500 imágenes participaron en el Concurso de Fotografía Ambiental: estos son los ganadores",
    "resumen": "",
@@ -875,20 +889,6 @@
    "destacada": false,
    "primeraVez": "2026-12-12T19:59:13.805Z",
    "titulo_en": "Nearly 1,500 images participated in the Environmental Photography Contest: these are the winners"
-  },
-  {
-   "id": "prensa-1p44nhf",
-   "titulo": "AMDECRUZ y WWF-Bolivia promueven infraestructura vial compatible con la biodiversidad",
-   "resumen": "",
-   "fecha": "2026-12-09T08:00:00.000Z",
-   "imagen": "https://www.bing.com/th?id=ONUT.KP0gR7_pZQGtmU_lFVGo0w&pid=News",
-   "credito": "© La Octava",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjdmWE82YzJuckdscGY3SWhVWHA5UDNTNUlLLVNGeVFpRGhOaGpDeVNtRVE5OC1IdkNVcVUySDdueC04WVhoeFM4c2tsTEJJZEZ5dGxmbFh0cmVSeGduNGhVZ2NDWnVCT18tSXZUcFJYdlFyZi03NlpmTjdqSEFRSExFdld1OVN1ekhMME1RMEdQYU0yamtNczZwX2xMM1o2RlJNNkdTWWNDZEMtRTJvU0t5NGVlMzd6b3NnRg?oc=5",
-   "fuente": "La Octava",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-10T04:31:10.990Z",
-   "titulo_en": "AMDECRUZ and WWF-Bolivia promote road infrastructure compatible with biodiversity"
   },
   {
    "id": "prensa-1pqxnle",
@@ -1048,7 +1048,7 @@
    "id": "prensa-uk1m64",
    "titulo": "Patria Milagro busca reducir en 68% los residuos plásticos mal gestionados a 2040 -",
    "resumen": "",
-   "fecha": "2026-12-02T08:00:00.000Z",
+   "fecha": "2026-12-02T23:34:06.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRZMGliM3JxSHV4Yl9lZExtWHJPa2FtZlN6NVJuRjd5Q2d4UVM0OGpQejhCX3N1TjVQQ3lrd1RYWlFIeFkwOXJ3a1pWdFBVR0Q3Zy1Md1lTbjNqOS11N1VmSGN5RFJPX3FVc2RSUUJBNC0wNW9EeHpsSXU5YmdMaGFXbUE0a1dhQXhrbFFIaF9IY21oS0xtampaQUlyTU01UjNyQ05kMXdRUGR0NnloS3RB?oc=5",
