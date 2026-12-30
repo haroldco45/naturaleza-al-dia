@@ -1,25 +1,27 @@
 {
- "actualizado": "2026-12-30T01:29:15.116Z",
- "actualizadoBogota": "29 de diciembre de 2026 a las 8:29 p. m.",
+ "actualizado": "2026-12-30T08:31:44.046Z",
+ "actualizadoBogota": "30 de diciembre de 2026 a las 3:31 a. m.",
  "fuentes": {
-  "wwfInicio": "error: bloqueado y sin respaldo",
-  "wwfNoticias": "error: sitio no disponible en esta corrida",
-  "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 12,
+  "fotosInicio": 5,
+  "wwfInicio": 3,
+  "wwfNoticias": 3,
+  "wwfRSS": 20,
+  "prensa": 13,
   "prensaBing": 12,
-  "prensaAmbiente": 7,
+  "prensaAmbiente": "error: HTTP 429",
   "notasAbiertas": 0,
-  "fotosPrensa": 8,
-  "paginasConFoto": 0,
+  "fotosPrensa": 9,
+  "paginasConFoto": 28,
   "fotosGaleria": 80,
   "videosCanal": 24,
   "traducciones": 0,
   "rutas": {
+   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
    "www.youtube.com": "directo"
   },
-  "segundos": 26
+  "segundos": 24
  },
  "wwf": [
   {
@@ -852,7 +854,7 @@
    "id": "prensa-i48hiu",
    "titulo": "Colombia presenta hoja de ruta para reducir los residuos mal gestionados y elevar el reciclaje del 13% al 59%",
    "resumen": "",
-   "fecha": "2026-12-10T10:08:39.000Z",
+   "fecha": "2026-12-10T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3dkNmlRSjA3cExlVEs1ZnUxZFg4S3Zja3ZHeEFBem52QVdTTTRrYlhnVGNuQ2t4a2VtOFJEaFg0UklzVnBZaWYydk9ZMUFGSUlvY1o0TEVmNS1tMlhGdGdjY3lodDhOb2szX2tyOGdTcFZjdUtoaEtKRjBBNmtrbXhSMHBPOGdQZERNS1p4Vk82TTd2RjV6Sld5VkZUM3p3dk5aRndrc200UkRVaXJrenNUNi03MDlrTkJlRFMzWkRzZFpMZGlBOWVUM29rZw?oc=5",
@@ -1062,7 +1064,7 @@
    "id": "prensa-uk1m64",
    "titulo": "Patria Milagro busca reducir en 68% los residuos plásticos mal gestionados a 2040 -",
    "resumen": "",
-   "fecha": "2026-12-02T23:34:06.000Z",
+   "fecha": "2026-12-02T08:00:00.000Z",
    "imagen": "",
    "credito": "",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRZMGliM3JxSHV4Yl9lZExtWHJPa2FtZlN6NVJuRjd5Q2d4UVM0OGpQejhCX3N1TjVQQ3lrd1RYWlFIeFkwOXJ3a1pWdFBVR0Q3Zy1Md1lTbjNqOS11N1VmSGN5RFJPX3FVc2RSUUJBNC0wNW9EeHpsSXU5YmdMaGFXbUE0a1dhQXhrbFFIaF9IY21oS0xtampaQUlyTU01UjNyQ05kMXdRUGR0NnloS3RB?oc=5",
@@ -1729,6 +1731,20 @@
    "destacada": false,
    "primeraVez": "2026-11-01T13:00:21.002Z",
    "titulo_en": "The huge debt to the oceans at the close of biodiversity COP17"
+  },
+  {
+   "id": "prensa-u8fhtj",
+   "titulo": "Inter Bogotá y WWF Colombia se unen para promover la protección ambiental",
+   "resumen": "",
+   "fecha": "2026-04-30T22:01:00.000Z",
+   "imagen": "https://img.lalr.co/cms/2026/04/30231940/old-parr-1.jpg?size=xl&ratio=r40_21&f=jpg",
+   "credito": "© larepublica",
+   "enlace": "https://www.larepublica.co/ocio/inter-bogota-y-wwf-colombia-se-unen-para-promover-la-proteccion-ambiental-4383752",
+   "fuente": "larepublica",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-30T08:31:44.046Z",
+   "fotoRevisada": true
   }
  ],
  "videos": [
@@ -3553,6 +3569,6 @@
     "pagina": "https://www.wwf.org.co/que_hacemos/jovenes/"
    }
   ],
-  "actualizado": "2026-12-29T03:55:52.062Z"
+  "actualizado": "2026-12-30T08:31:44.046Z"
  }
 }
