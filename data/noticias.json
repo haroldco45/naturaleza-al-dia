@@ -1,26 +1,25 @@
 {
- "actualizado": "2026-12-29T03:55:52.062Z",
- "actualizadoBogota": "28 de diciembre de 2026 a las 10:55 p. m.",
+ "actualizado": "2026-12-30T01:29:15.116Z",
+ "actualizadoBogota": "29 de diciembre de 2026 a las 8:29 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 12,
   "prensaBing": 12,
   "prensaAmbiente": 7,
   "notasAbiertas": 0,
   "fotosPrensa": 8,
-  "paginasConFoto": 28,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
-  "videosCanal": "error: no encontré el canal",
+  "videosCanal": 24,
   "traducciones": 0,
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
-   "www.bing.com": "directo"
+   "www.bing.com": "directo",
+   "www.youtube.com": "directo"
   },
-  "segundos": 50
+  "segundos": 26
  },
  "wwf": [
   {
@@ -668,6 +667,20 @@
  ],
  "prensa": [
   {
+   "id": "prensa-1v66a41",
+   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
+   "resumen": "",
+   "fecha": "2026-12-29T23:23:02.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
+   "fuente": "Bogota.gov.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2026-12-11T10:50:16.560Z",
+   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
+  },
+  {
    "id": "prensa-jhma1e",
    "titulo": "Colombia: la amenaza del Gobierno de sacar a Caquetá y Putumayo de la Amazonía alerta sobre los intereses extractivos en esos departamentos",
    "resumen": "",
@@ -680,20 +693,6 @@
    "destacada": false,
    "primeraVez": "2026-12-28T21:01:42.938Z",
    "titulo_en": "Colombia: The government's threat to remove Caquetá and Putumayo from the Amazon region highlights the extractive interests in these departments"
-  },
-  {
-   "id": "prensa-1v66a41",
-   "titulo": "Plan de Manejo del Parque Entrenubes refuerza la conservación de este ecosistema de Bogotá",
-   "resumen": "",
-   "fecha": "2026-12-27T02:49:59.000Z",
-   "imagen": "",
-   "credito": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVdMd3ZZc2F4R1pqcnBEOXJBdWdYazlIVFJwSDlFUVk4cUlhcC00VzJoY2QxTlJNM1BVQkR2RnYzVzJkS0FuV3dtM1RRLTNmOFRYdlB1dEtqaU1MdVJwRFZTdm5ZVTl1VVZrM1hqQ2dubk11YkRrdTEyeF9pN2lTS0ZCLW1FQlNXZ2h2LTVZa2prUHltdXZCb04weDlxOXBQSXVBckxtMFBIZS1aR3A5S2xXR0c?oc=5",
-   "fuente": "Bogota.gov.co",
-   "tipo": "prensa",
-   "destacada": false,
-   "primeraVez": "2026-12-11T10:50:16.560Z",
-   "titulo_en": "Entrenubes Park Management Plan reinforces the conservation of this Bogotá ecosystem"
   },
   {
    "id": "prensa-fwr2xy",
