@@ -1,27 +1,25 @@
 {
- "actualizado": "2026-12-30T16:54:05.979Z",
- "actualizadoBogota": "30 de diciembre de 2026 a las 11:54 a. m.",
+ "actualizado": "2026-12-31T03:31:17.327Z",
+ "actualizadoBogota": "30 de diciembre de 2026 a las 10:31 p. m.",
  "fuentes": {
-  "fotosInicio": 5,
-  "wwfInicio": 3,
-  "wwfNoticias": 3,
-  "wwfRSS": 20,
+  "wwfInicio": "error: bloqueado y sin respaldo",
+  "wwfNoticias": "error: sitio no disponible en esta corrida",
+  "wwfRSS": "error: sitio no disponible en esta corrida",
   "prensa": 13,
-  "prensaBing": 11,
+  "prensaBing": 12,
   "prensaAmbiente": 8,
   "notasAbiertas": 0,
   "fotosPrensa": 8,
   "fotosGaleria": 80,
-  "videosCanal": 24,
-  "traducciones": 0,
+  "videosCanal": 0,
+  "traducciones": 1,
   "errorTraduccion": "google: HTTP 429",
   "rutas": {
-   "www.wwf.org.co": "directo",
    "news.google.com": "directo",
    "www.bing.com": "directo",
-   "www.youtube.com": "directo"
+   "www.youtube.com": "r.jina.ai"
   },
-  "segundos": 4
+  "segundos": 44
  },
  "wwf": [
   {
@@ -693,7 +691,8 @@
    "fuente": "Caracol Radio",
    "tipo": "prensa",
    "destacada": false,
-   "primeraVez": "2026-12-30T16:54:05.979Z"
+   "primeraVez": "2026-12-30T16:54:05.979Z",
+   "titulo_en": "Project Guacamaya: AI to protect the Amazon"
   },
   {
    "id": "prensa-jhma1e",
