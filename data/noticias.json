@@ -1,25 +1,24 @@
 {
- "actualizado": "2026-12-31T03:31:17.327Z",
- "actualizadoBogota": "30 de diciembre de 2026 a las 10:31 p. m.",
+ "actualizado": "2027-01-01T18:01:00.841Z",
+ "actualizadoBogota": "1 de enero de 2027 a las 1:01 p. m.",
  "fuentes": {
   "wwfInicio": "error: bloqueado y sin respaldo",
   "wwfNoticias": "error: sitio no disponible en esta corrida",
   "wwfRSS": "error: sitio no disponible en esta corrida",
-  "prensa": 13,
-  "prensaBing": 12,
-  "prensaAmbiente": 8,
+  "prensa": "error: HTTP 429",
+  "prensaBing": 11,
+  "prensaAmbiente": "error: HTTP 429",
   "notasAbiertas": 0,
-  "fotosPrensa": 8,
+  "fotosPrensa": 10,
+  "paginasConFoto": 0,
   "fotosGaleria": 80,
-  "videosCanal": 0,
-  "traducciones": 1,
-  "errorTraduccion": "google: HTTP 429",
+  "videosCanal": 24,
+  "traducciones": 0,
   "rutas": {
-   "news.google.com": "directo",
    "www.bing.com": "directo",
-   "www.youtube.com": "r.jina.ai"
+   "www.youtube.com": "directo"
   },
-  "segundos": 44
+  "segundos": 19
  },
  "wwf": [
   {
@@ -1729,6 +1728,62 @@
    "destacada": false,
    "primeraVez": "2026-11-18T19:19:03.472Z",
    "titulo_en": "#WeLoveBogotá: Share what you love most about the capital and support it in the ‘We Love Cities’ initiative"
+  },
+  {
+   "id": "prensa-96gtc1",
+   "titulo": "Inter Bogotá y WWF Colombia se unen para promover la protección ambiental",
+   "resumen": "",
+   "fecha": "2026-04-30T22:01:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://www.msn.com/es-co/noticias/other/inter-bogot%C3%A1-y-wwf-colombia-se-unen-para-promover-la-protecci%C3%B3n-ambiental/ar-AA228ViN",
+   "fuente": "MSN",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2027-01-01T18:01:00.841Z",
+   "fotoRevisada": true
+  },
+  {
+   "id": "prensa-zl678f",
+   "titulo": "Itaú Colombia y WWF Colombia lanzan la segunda fase de “Páramos para el Futuro” para proteger las fábricas de agua del país",
+   "resumen": "",
+   "fecha": "2026-04-24T08:00:00.000Z",
+   "imagen": "https://i.revistapym.com.co/cms/2026/04/24143745/3-10.png?w=1280",
+   "credito": "© revistapym.com.co",
+   "enlace": "https://www.revistapym.com.co/articulos/marcas-sostenibles/97131/itau-colombia-y-wwf-colombia-lanzan-la-segunda-fase-de-paramos-para-el-futuro-para-proteger-las-fabricas-de-agua-del-pais",
+   "fuente": "revistapym.com.co",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2027-01-01T18:01:00.841Z",
+   "fotoRevisada": true
+  },
+  {
+   "id": "prensa-8pkoj2",
+   "titulo": "WWF Colombia anuncia quiénes son los jóvenes que más saben de biodiversidad en el país, a través de la iniciativa Sabiduría Salvaje",
+   "resumen": "",
+   "fecha": "2024-10-24T09:12:00.000Z",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/10/24/671ab63f58e81.jpeg",
+   "credito": "© El Tiempo",
+   "enlace": "https://www.eltiempo.com/vida/medio-ambiente/wwf-colombia-anuncia-quienes-son-los-jovenes-que-mas-saben-de-biodiversidad-en-el-pais-a-traves-de-la-iniciativa-sabiduria-salvaje-3393456",
+   "fuente": "El Tiempo",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2027-01-01T18:01:00.841Z",
+   "fotoRevisada": true
+  },
+  {
+   "id": "prensa-pyp7h3",
+   "titulo": "WWF celebra la designación de Colombia como país sede de la COP de Biodiversidad 2024",
+   "resumen": "",
+   "fecha": "2023-12-17T16:00:00.000Z",
+   "imagen": "",
+   "credito": "",
+   "enlace": "https://wwf.panda.org/es/?10452366/COPCBDColombia",
+   "fuente": "Panda",
+   "tipo": "prensa",
+   "destacada": false,
+   "primeraVez": "2027-01-01T18:01:00.841Z",
+   "fotoRevisada": true
   }
  ],
  "videos": [
